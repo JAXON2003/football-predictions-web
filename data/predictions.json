@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "refresh_mode": "automatic",
-  "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
-  "valid_until_utc": "2026-11-29T23:43:08.410337+00:00",
+  "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
+  "valid_until_utc": "2026-11-30T06:58:59.633557+00:00",
   "model": {
     "version": "poisson-20261101T094559791860Z-b9e4f90e",
     "fitted_as_of": "2026-11-01",
@@ -12,501 +12,7 @@
   },
   "forecasts": [
     {
-      "forecast_id": "cb44516cf975be1794fa8dad",
-      "fixture_id": "football-data.org:564760",
-      "country": "Spain",
-      "competition": "La Liga",
-      "competition_code": "SP1",
-      "date": "2026-11-28",
-      "kickoff_utc": "2026-11-28T13:00:00+00:00",
-      "home_team": "Betis",
-      "away_team": "Vallecano",
-      "generated_at_utc": "2026-11-28T11:44:42.560816+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
-      "probabilities": {
-        "home": 0.593941217702508,
-        "draw": 0.21597719224469006,
-        "away": 0.19008159005280204,
-        "home_or_draw": 0.809918409947198,
-        "home_or_away": 0.78402280775531,
-        "draw_or_away": 0.4060587822974921
-      },
-      "predicted_result": "H",
-      "highest_probability_double_chance": "1X",
-      "limited_history": false,
-      "home_history_matches": 629,
-      "away_history_matches": 640
-    },
-    {
-      "forecast_id": "49e3de5adaf1899eba3a1625",
-      "fixture_id": "football-data.org:558513",
-      "country": "Italy",
-      "competition": "Serie A",
-      "competition_code": "I1",
-      "date": "2026-11-28",
-      "kickoff_utc": "2026-11-28T14:00:00+00:00",
-      "home_team": "Frosinone",
-      "away_team": "Parma",
-      "generated_at_utc": "2026-11-28T11:44:42.584636+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
-      "probabilities": {
-        "home": 0.5404605235198803,
-        "draw": 0.22902890092560643,
-        "away": 0.23051057555451337,
-        "home_or_draw": 0.7694894244454867,
-        "home_or_away": 0.7709710990743937,
-        "draw_or_away": 0.45953947648011984
-      },
-      "predicted_result": "H",
-      "highest_probability_double_chance": "12",
-      "limited_history": false,
-      "home_history_matches": 522,
-      "away_history_matches": 548
-    },
-    {
-      "forecast_id": "6470bb8c66ff62686f49d497",
-      "fixture_id": "football-data.org:565866",
-      "country": "Germany",
-      "competition": "Bundesliga",
-      "competition_code": "D1",
-      "date": "2026-11-28",
-      "kickoff_utc": "2026-11-28T14:30:00+00:00",
-      "home_team": "FC Koln",
-      "away_team": "Elversberg",
-      "generated_at_utc": "2026-11-28T11:44:42.608272+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
-      "probabilities": {
-        "home": 0.44664930767791033,
-        "draw": 0.240964629455539,
-        "away": 0.31238606286655063,
-        "home_or_draw": 0.6876139371334493,
-        "home_or_away": 0.759035370544461,
-        "draw_or_away": 0.5533506923220897
-      },
-      "predicted_result": "H",
-      "highest_probability_double_chance": "12",
-      "limited_history": false,
-      "home_history_matches": 554,
-      "away_history_matches": 112
-    },
-    {
-      "forecast_id": "c408e3ddda38e4c98c7b9d18",
-      "fixture_id": "football-data.org:565867",
-      "country": "Germany",
-      "competition": "Bundesliga",
-      "competition_code": "D1",
-      "date": "2026-11-28",
-      "kickoff_utc": "2026-11-28T14:30:00+00:00",
-      "home_team": "Mainz",
-      "away_team": "Union Berlin",
-      "generated_at_utc": "2026-11-28T11:44:42.632675+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
-      "probabilities": {
-        "home": 0.5737172222340188,
-        "draw": 0.21855299111169435,
-        "away": 0.20772978665428696,
-        "home_or_draw": 0.7922702133457131,
-        "home_or_away": 0.7814470088883058,
-        "draw_or_away": 0.42628277776598134
-      },
-      "predicted_result": "H",
-      "highest_probability_double_chance": "1X",
-      "limited_history": false,
-      "home_history_matches": 554,
-      "away_history_matches": 554
-    },
-    {
-      "forecast_id": "7b9f8b956817e34c209dad13",
-      "fixture_id": "football-data.org:565868",
-      "country": "Germany",
-      "competition": "Bundesliga",
-      "competition_code": "D1",
-      "date": "2026-11-28",
-      "kickoff_utc": "2026-11-28T14:30:00+00:00",
-      "home_team": "Paderborn",
-      "away_team": "Schalke 04",
-      "generated_at_utc": "2026-11-28T11:44:42.656996+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
-      "probabilities": {
-        "home": 0.43088716734486865,
-        "draw": 0.25459531961390225,
-        "away": 0.31451751304122905,
-        "home_or_draw": 0.6854824869587709,
-        "home_or_away": 0.7454046803860976,
-        "draw_or_away": 0.5691128326551314
-      },
-      "predicted_result": "H",
-      "highest_probability_double_chance": "12",
-      "limited_history": false,
-      "home_history_matches": 486,
-      "away_history_matches": 554
-    },
-    {
-      "forecast_id": "0d091488294fb78cc5a52c3a",
-      "fixture_id": "football-data.org:565874",
-      "country": "Germany",
-      "competition": "Bundesliga",
-      "competition_code": "D1",
-      "date": "2026-11-28",
-      "kickoff_utc": "2026-11-28T14:30:00+00:00",
-      "home_team": "Hamburg",
-      "away_team": "Bayern Munich",
-      "generated_at_utc": "2026-11-28T11:44:42.681304+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
-      "probabilities": {
-        "home": 0.05997618890787193,
-        "draw": 0.10616884033162831,
-        "away": 0.8338549707604997,
-        "home_or_draw": 0.16614502923950025,
-        "home_or_away": 0.8938311596683717,
-        "draw_or_away": 0.9400238110921281
-      },
-      "predicted_result": "A",
-      "highest_probability_double_chance": "X2",
-      "limited_history": false,
-      "home_history_matches": 554,
-      "away_history_matches": 554
-    },
-    {
-      "forecast_id": "ecfa23d6bb9101c31541062a",
-      "fixture_id": "football-data.org:560652",
-      "country": "England",
-      "competition": "Premier League",
-      "competition_code": "E0",
-      "date": "2026-11-28",
-      "kickoff_utc": "2026-11-28T15:00:00+00:00",
-      "home_team": "Leeds",
-      "away_team": "Coventry",
-      "generated_at_utc": "2026-11-28T11:44:42.705244+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
-      "probabilities": {
-        "home": 0.5303759158681095,
-        "draw": 0.23989108605008097,
-        "away": 0.22973299808180958,
-        "home_or_draw": 0.7702670019181905,
-        "home_or_away": 0.7601089139499191,
-        "draw_or_away": 0.46962408413189055
-      },
-      "predicted_result": "H",
-      "highest_probability_double_chance": "1X",
-      "limited_history": false,
-      "home_history_matches": 715,
-      "away_history_matches": 735
-    },
-    {
-      "forecast_id": "18826ba4ede3d572c0a18ced",
-      "fixture_id": "football-data.org:560655",
-      "country": "England",
-      "competition": "Premier League",
-      "competition_code": "E0",
-      "date": "2026-11-28",
-      "kickoff_utc": "2026-11-28T15:00:00+00:00",
-      "home_team": "Man United",
-      "away_team": "Brentford",
-      "generated_at_utc": "2026-11-28T11:44:42.729120+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
-      "probabilities": {
-        "home": 0.3746161716227459,
-        "draw": 0.2498054964003064,
-        "away": 0.3755783319769477,
-        "home_or_draw": 0.6244216680230523,
-        "home_or_away": 0.7501945035996935,
-        "draw_or_away": 0.625383828377254
-      },
-      "predicted_result": "A",
-      "highest_probability_double_chance": "12",
-      "limited_history": false,
-      "home_history_matches": 619,
-      "away_history_matches": 707
-    },
-    {
-      "forecast_id": "81d8134910c127eaefbb3df8",
-      "fixture_id": "football-data.org:564767",
-      "country": "Spain",
-      "competition": "La Liga",
-      "competition_code": "SP1",
-      "date": "2026-11-28",
-      "kickoff_utc": "2026-11-28T15:15:00+00:00",
-      "home_team": "Malaga",
-      "away_team": "Ath Bilbao",
-      "generated_at_utc": "2026-11-28T11:44:42.752624+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
-      "probabilities": {
-        "home": 0.304635940131274,
-        "draw": 0.2703353005218952,
-        "away": 0.4250287593468308,
-        "home_or_draw": 0.5749712406531692,
-        "home_or_away": 0.7296646994781049,
-        "draw_or_away": 0.6953640598687261
-      },
-      "predicted_result": "A",
-      "highest_probability_double_chance": "12",
-      "limited_history": false,
-      "home_history_matches": 611,
-      "away_history_matches": 620
-    },
-    {
-      "forecast_id": "d463c17827df9deacf119208",
-      "fixture_id": "football-data.org:558825",
-      "country": "Netherlands",
-      "competition": "Eredivisie",
-      "competition_code": "N1",
-      "date": "2026-11-28",
-      "kickoff_utc": "2026-11-28T15:30:00+00:00",
-      "home_team": "Excelsior",
-      "away_team": "Telstar",
-      "generated_at_utc": "2026-11-28T11:44:42.776367+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
-      "probabilities": {
-        "home": 0.38444275957976326,
-        "draw": 0.2428980444574822,
-        "away": 0.3726591959627546,
-        "home_or_draw": 0.6273408040372455,
-        "home_or_away": 0.7571019555425178,
-        "draw_or_away": 0.6155572404202367
-      },
-      "predicted_result": "H",
-      "highest_probability_double_chance": "12",
-      "limited_history": false,
-      "home_history_matches": 353,
-      "away_history_matches": 47
-    },
-    {
-      "forecast_id": "f93167c1e4631256a9114459",
-      "fixture_id": "football-data.org:567357",
-      "country": "Portugal",
-      "competition": "Primeira Liga",
-      "competition_code": "P1",
-      "date": "2026-11-28",
-      "kickoff_utc": "2026-11-28T15:30:00+00:00",
-      "home_team": "Moreirense",
-      "away_team": "Santa Clara",
-      "generated_at_utc": "2026-11-28T11:44:42.800037+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
-      "probabilities": {
-        "home": 0.33309134120331035,
-        "draw": 0.28468662633972336,
-        "away": 0.38222203245696634,
-        "home_or_draw": 0.6177779675430337,
-        "home_or_away": 0.7153133736602767,
-        "draw_or_away": 0.6669086587966897
-      },
-      "predicted_result": "A",
-      "highest_probability_double_chance": "12",
-      "limited_history": false,
-      "home_history_matches": 415,
-      "away_history_matches": 249
-    },
-    {
-      "forecast_id": "67796b8a7c255c7c71105dae",
-      "fixture_id": "football-data.org:567362",
-      "country": "Portugal",
-      "competition": "Primeira Liga",
-      "competition_code": "P1",
-      "date": "2026-11-28",
-      "kickoff_utc": "2026-11-28T15:30:00+00:00",
-      "home_team": "Arouca",
-      "away_team": "Rio Ave",
-      "generated_at_utc": "2026-11-28T11:44:42.824175+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
-      "probabilities": {
-        "home": 0.5400097683872187,
-        "draw": 0.2507538412447091,
-        "away": 0.20923639036807223,
-        "home_or_draw": 0.7907636096319278,
-        "home_or_away": 0.749246158755291,
-        "draw_or_away": 0.45999023161278135
-      },
-      "predicted_result": "H",
-      "highest_probability_double_chance": "1X",
-      "limited_history": false,
-      "home_history_matches": 313,
-      "away_history_matches": 505
-    },
-    {
-      "forecast_id": "ee71e5e998304a0a14f9fb41",
-      "fixture_id": "football-data.org:559612",
-      "country": "France",
-      "competition": "Ligue 1",
-      "competition_code": "F1",
-      "date": "2026-11-28",
-      "kickoff_utc": "2026-11-28T16:15:00+00:00",
-      "home_team": "Angers",
-      "away_team": "Lens",
-      "generated_at_utc": "2026-11-28T11:44:42.848358+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
-      "probabilities": {
-        "home": 0.19193310392709645,
-        "draw": 0.23091313050276321,
-        "away": 0.5771537655701404,
-        "home_or_draw": 0.4228462344298597,
-        "home_or_away": 0.7690868694972368,
-        "draw_or_away": 0.8080668960729036
-      },
-      "predicted_result": "A",
-      "highest_probability_double_chance": "X2",
-      "limited_history": false,
-      "home_history_matches": 601,
-      "away_history_matches": 597
-    },
-    {
-      "forecast_id": "2ad717ecc2a61a986bf33a71",
-      "fixture_id": "football-data.org:558514",
-      "country": "Italy",
-      "competition": "Serie A",
-      "competition_code": "I1",
-      "date": "2026-11-28",
-      "kickoff_utc": "2026-11-28T17:00:00+00:00",
-      "home_team": "Torino",
-      "away_team": "Lazio",
-      "generated_at_utc": "2026-11-28T11:44:42.872257+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
-      "probabilities": {
-        "home": 0.23741582623486632,
-        "draw": 0.23636972956637725,
-        "away": 0.5262144441987565,
-        "home_or_draw": 0.4737855558012436,
-        "home_or_away": 0.7636302704336229,
-        "draw_or_away": 0.7625841737651338
-      },
-      "predicted_result": "A",
-      "highest_probability_double_chance": "12",
-      "limited_history": false,
-      "home_history_matches": 628,
-      "away_history_matches": 620
-    },
-    {
-      "forecast_id": "96ac2ed4ef2743400b5bf933",
-      "fixture_id": "football-data.org:560653",
-      "country": "England",
-      "competition": "Premier League",
-      "competition_code": "E0",
-      "date": "2026-11-28",
-      "kickoff_utc": "2026-11-28T17:30:00+00:00",
-      "home_team": "Ipswich",
-      "away_team": "Aston Villa",
-      "generated_at_utc": "2026-11-28T11:44:42.895807+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
-      "probabilities": {
-        "home": 0.2986026553537057,
-        "draw": 0.25101820082094956,
-        "away": 0.45037914382534466,
-        "home_or_draw": 0.5496208561746553,
-        "home_or_away": 0.7489817991790504,
-        "draw_or_away": 0.7013973446462942
-      },
-      "predicted_result": "A",
-      "highest_probability_double_chance": "12",
-      "limited_history": false,
-      "home_history_matches": 729,
-      "away_history_matches": 643
-    },
-    {
-      "forecast_id": "63b9e37ac3023e1c6de28039",
-      "fixture_id": "football-data.org:564759",
-      "country": "Spain",
-      "competition": "La Liga",
-      "competition_code": "SP1",
-      "date": "2026-11-28",
-      "kickoff_utc": "2026-11-28T17:30:00+00:00",
-      "home_team": "Elche",
-      "away_team": "Ath Madrid",
-      "generated_at_utc": "2026-11-28T11:44:42.919411+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
-      "probabilities": {
-        "home": 0.22628545590083268,
-        "draw": 0.25999800554462,
-        "away": 0.5137165385545474,
-        "home_or_draw": 0.48628346144545265,
-        "home_or_away": 0.7400019944553801,
-        "draw_or_away": 0.7737145440991673
-      },
-      "predicted_result": "A",
-      "highest_probability_double_chance": "X2",
-      "limited_history": false,
-      "home_history_matches": 619,
-      "away_history_matches": 621
-    },
-    {
-      "forecast_id": "96d70cc2ae4111def9a8f0e8",
-      "fixture_id": "football-data.org:565870",
-      "country": "Germany",
-      "competition": "Bundesliga",
-      "competition_code": "D1",
-      "date": "2026-11-28",
-      "kickoff_utc": "2026-11-28T17:30:00+00:00",
-      "home_team": "Stuttgart",
-      "away_team": "Ein Frankfurt",
-      "generated_at_utc": "2026-11-28T11:44:42.947897+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
-      "probabilities": {
-        "home": 0.5283618068442018,
-        "draw": 0.22116501478093598,
-        "away": 0.2504731783748622,
-        "home_or_draw": 0.7495268216251377,
-        "home_or_away": 0.7788349852190639,
-        "draw_or_away": 0.4716381931557982
-      },
-      "predicted_result": "H",
-      "highest_probability_double_chance": "12",
-      "limited_history": false,
-      "home_history_matches": 554,
-      "away_history_matches": 554
-    },
-    {
-      "forecast_id": "9cb0cb3d83a279a6e9fa7f51",
-      "fixture_id": "football-data.org:558826",
-      "country": "Netherlands",
-      "competition": "Eredivisie",
-      "competition_code": "N1",
-      "date": "2026-11-28",
-      "kickoff_utc": "2026-11-28T17:45:00+00:00",
-      "home_team": "PSV Eindhoven",
-      "away_team": "Go Ahead Eagles",
-      "generated_at_utc": "2026-11-28T11:44:42.972312+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
-      "probabilities": {
-        "home": 0.8983854255483777,
-        "draw": 0.06792188119879922,
-        "away": 0.03369269325282297,
-        "home_or_draw": 0.966307306747177,
-        "home_or_away": 0.9320781188012007,
-        "draw_or_away": 0.10161457445162218
-      },
-      "predicted_result": "H",
-      "highest_probability_double_chance": "1X",
-      "limited_history": false,
-      "home_history_matches": 549,
-      "away_history_matches": 285
-    },
-    {
-      "forecast_id": "dca3fd9069e96c29dc9a9199",
-      "fixture_id": "football-data.org:567364",
-      "country": "Portugal",
-      "competition": "Primeira Liga",
-      "competition_code": "P1",
-      "date": "2026-11-28",
-      "kickoff_utc": "2026-11-28T18:00:00+00:00",
-      "home_team": "Academico Viseu",
-      "away_team": "Alverca",
-      "generated_at_utc": "2026-11-28T11:44:42.996025+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
-      "probabilities": {
-        "home": 0.4066988911718086,
-        "draw": 0.2693898760872058,
-        "away": 0.32391123274098566,
-        "home_or_draw": 0.6760887672590143,
-        "home_or_away": 0.7306101239127942,
-        "draw_or_away": 0.5933011088281914
-      },
-      "predicted_result": "H",
-      "highest_probability_double_chance": "12",
-      "limited_history": false,
-      "home_history_matches": 11,
-      "away_history_matches": 45
-    },
-    {
-      "forecast_id": "a5a854ebcb74d4ee957c900f",
+      "forecast_id": "9d18255dce29eea4943f84f1",
       "fixture_id": "football-data.org:558518",
       "country": "Italy",
       "competition": "Serie A",
@@ -515,8 +21,8 @@
       "kickoff_utc": "2026-11-28T19:45:00+00:00",
       "home_team": "Inter",
       "away_team": "Genoa",
-      "generated_at_utc": "2026-11-28T11:44:43.019688+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+      "generated_at_utc": "2026-11-28T19:00:34.319186+00:00",
+      "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
       "probabilities": {
         "home": 0.7502636613926992,
         "draw": 0.15513593041637663,
@@ -532,7 +38,7 @@
       "away_history_matches": 620
     },
     {
-      "forecast_id": "6f30fcc8df6d71b9026b713a",
+      "forecast_id": "f3bf597502e583ef39718ca4",
       "fixture_id": "football-data.org:559613",
       "country": "France",
       "competition": "Ligue 1",
@@ -541,8 +47,8 @@
       "kickoff_utc": "2026-11-28T19:45:00+00:00",
       "home_team": "Le Havre",
       "away_team": "Strasbourg",
-      "generated_at_utc": "2026-11-28T11:44:43.043656+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+      "generated_at_utc": "2026-11-28T19:00:34.342315+00:00",
+      "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
       "probabilities": {
         "home": 0.2819283085132049,
         "draw": 0.24654173460254084,
@@ -558,7 +64,7 @@
       "away_history_matches": 368
     },
     {
-      "forecast_id": "10182241733899b754683f7e",
+      "forecast_id": "720be285925806e833c93df1",
       "fixture_id": "football-data.org:559614",
       "country": "France",
       "competition": "Ligue 1",
@@ -567,8 +73,8 @@
       "kickoff_utc": "2026-11-28T19:45:00+00:00",
       "home_team": "Paris SG",
       "away_team": "Lorient",
-      "generated_at_utc": "2026-11-28T11:44:43.067738+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+      "generated_at_utc": "2026-11-28T19:00:34.365539+00:00",
+      "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
       "probabilities": {
         "home": 0.7610206527830347,
         "draw": 0.14962676535536892,
@@ -584,7 +90,7 @@
       "away_history_matches": 597
     },
     {
-      "forecast_id": "08e16f33e06631224f654777",
+      "forecast_id": "fbabf69a370a98e3063f7110",
       "fixture_id": "football-data.org:559617",
       "country": "France",
       "competition": "Ligue 1",
@@ -593,8 +99,8 @@
       "kickoff_utc": "2026-11-28T19:45:00+00:00",
       "home_team": "Le Mans",
       "away_team": "Lille",
-      "generated_at_utc": "2026-11-28T11:44:43.091556+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+      "generated_at_utc": "2026-11-28T19:00:34.388310+00:00",
+      "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
       "probabilities": {
         "home": 0.19946972224871057,
         "draw": 0.24548406963718997,
@@ -610,7 +116,7 @@
       "away_history_matches": 597
     },
     {
-      "forecast_id": "8d2848d43552db61c5dd3e45",
+      "forecast_id": "4f5260029021edb382dcff98",
       "fixture_id": "football-data.org:559620",
       "country": "France",
       "competition": "Ligue 1",
@@ -619,8 +125,8 @@
       "kickoff_utc": "2026-11-28T19:45:00+00:00",
       "home_team": "Nice",
       "away_team": "Troyes",
-      "generated_at_utc": "2026-11-28T11:44:43.115277+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+      "generated_at_utc": "2026-11-28T19:00:34.411113+00:00",
+      "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
       "probabilities": {
         "home": 0.5499309322704691,
         "draw": 0.24010121617895788,
@@ -636,7 +142,7 @@
       "away_history_matches": 600
     },
     {
-      "forecast_id": "760bbe4f7f349b080341b011",
+      "forecast_id": "296d546c093ad68525de7ee8",
       "fixture_id": "football-data.org:558819",
       "country": "Netherlands",
       "competition": "Eredivisie",
@@ -645,8 +151,8 @@
       "kickoff_utc": "2026-11-28T20:00:00+00:00",
       "home_team": "Cambuur",
       "away_team": "Sparta Rotterdam",
-      "generated_at_utc": "2026-11-28T11:44:43.139116+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+      "generated_at_utc": "2026-11-28T19:00:34.433884+00:00",
+      "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
       "probabilities": {
         "home": 0.4125573757369483,
         "draw": 0.23451741252140426,
@@ -662,7 +168,7 @@
       "away_history_matches": 311
     },
     {
-      "forecast_id": "a74c714ac010d8f181c5b024",
+      "forecast_id": "4c9a5f6b107d20bdf66bf186",
       "fixture_id": "football-data.org:564762",
       "country": "Spain",
       "competition": "La Liga",
@@ -671,8 +177,8 @@
       "kickoff_utc": "2026-11-28T20:00:00+00:00",
       "home_team": "Real Madrid",
       "away_team": "Alaves",
-      "generated_at_utc": "2026-11-28T11:44:43.162741+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+      "generated_at_utc": "2026-11-28T19:00:34.456774+00:00",
+      "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
       "probabilities": {
         "home": 0.8018752735906796,
         "draw": 0.1282122045856325,
@@ -688,7 +194,7 @@
       "away_history_matches": 523
     },
     {
-      "forecast_id": "80a83619d3aac5083da55d4a",
+      "forecast_id": "2f59236d5d15554bc762e012",
       "fixture_id": "football-data.org:567356",
       "country": "Portugal",
       "competition": "Primeira Liga",
@@ -697,8 +203,8 @@
       "kickoff_utc": "2026-11-28T20:30:00+00:00",
       "home_team": "Guimaraes",
       "away_team": "Estrela",
-      "generated_at_utc": "2026-11-28T11:44:43.186452+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+      "generated_at_utc": "2026-11-28T19:00:34.479492+00:00",
+      "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
       "probabilities": {
         "home": 0.5620216407123669,
         "draw": 0.23840376268675265,
@@ -714,7 +220,7 @@
       "away_history_matches": 113
     },
     {
-      "forecast_id": "a3c64e9406fb4eebc106740d",
+      "forecast_id": "915f3d2b6cdd542d36ffa3e8",
       "fixture_id": "football-data.org:555101",
       "country": "Brazil",
       "competition": "S\u00e9rie A",
@@ -723,8 +229,8 @@
       "kickoff_utc": "2026-11-29T00:00:00+00:00",
       "home_team": "Botafogo RJ",
       "away_team": "Bahia",
-      "generated_at_utc": "2026-11-28T11:44:43.210779+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+      "generated_at_utc": "2026-11-28T19:00:34.502036+00:00",
+      "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
       "probabilities": {
         "home": 0.41130482695335924,
         "draw": 0.27390013130334767,
@@ -740,7 +246,7 @@
       "away_history_matches": 454
     },
     {
-      "forecast_id": "09c38456f72301b3c6453de5",
+      "forecast_id": "63b4c2e910f6caaac3711d5e",
       "fixture_id": "football-data.org:558827",
       "country": "Netherlands",
       "competition": "Eredivisie",
@@ -749,8 +255,8 @@
       "kickoff_utc": "2026-11-29T11:15:00+00:00",
       "home_team": "Den Haag",
       "away_team": "Utrecht",
-      "generated_at_utc": "2026-11-28T11:44:43.234453+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+      "generated_at_utc": "2026-11-28T19:00:34.524867+00:00",
+      "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
       "probabilities": {
         "home": 0.2802286406768282,
         "draw": 0.21997433268364755,
@@ -766,7 +272,7 @@
       "away_history_matches": 548
     },
     {
-      "forecast_id": "a48ce7b791f940eafab850c3",
+      "forecast_id": "2e5ecd1c49a718516d7630a9",
       "fixture_id": "football-data.org:558517",
       "country": "Italy",
       "competition": "Serie A",
@@ -775,8 +281,8 @@
       "kickoff_utc": "2026-11-29T11:30:00+00:00",
       "home_team": "Udinese",
       "away_team": "Fiorentina",
-      "generated_at_utc": "2026-11-28T11:44:43.258173+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+      "generated_at_utc": "2026-11-28T19:00:34.547433+00:00",
+      "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
       "probabilities": {
         "home": 0.34060551557115637,
         "draw": 0.26011433890834607,
@@ -792,7 +298,7 @@
       "away_history_matches": 620
     },
     {
-      "forecast_id": "d703f0867e9f90b8f9ad341f",
+      "forecast_id": "106924c2c49d8310dc8c7e75",
       "fixture_id": "football-data.org:560656",
       "country": "England",
       "competition": "Premier League",
@@ -801,8 +307,8 @@
       "kickoff_utc": "2026-11-29T12:00:00+00:00",
       "home_team": "Everton",
       "away_team": "Liverpool",
-      "generated_at_utc": "2026-11-28T11:44:43.281845+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+      "generated_at_utc": "2026-11-28T19:00:34.570276+00:00",
+      "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
       "probabilities": {
         "home": 0.2774036439698852,
         "draw": 0.24271067169502572,
@@ -818,7 +324,7 @@
       "away_history_matches": 619
     },
     {
-      "forecast_id": "c0a06f340346466e4c8421aa",
+      "forecast_id": "2692c5be2ebe33523a14cea8",
       "fixture_id": "football-data.org:564761",
       "country": "Spain",
       "competition": "La Liga",
@@ -827,8 +333,8 @@
       "kickoff_utc": "2026-11-29T13:00:00+00:00",
       "home_team": "Valencia",
       "away_team": "Osasuna",
-      "generated_at_utc": "2026-11-28T11:44:43.305424+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+      "generated_at_utc": "2026-11-28T19:00:34.592818+00:00",
+      "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
       "probabilities": {
         "home": 0.49183813391906267,
         "draw": 0.25709616354225756,
@@ -844,7 +350,7 @@
       "away_history_matches": 637
     },
     {
-      "forecast_id": "0d634b034109af0228afec80",
+      "forecast_id": "ab1fdd9a1ccd87fb8802c506",
       "fixture_id": "football-data.org:558821",
       "country": "Netherlands",
       "competition": "Eredivisie",
@@ -853,8 +359,8 @@
       "kickoff_utc": "2026-11-29T13:30:00+00:00",
       "home_team": "For Sittard",
       "away_team": "Heerenveen",
-      "generated_at_utc": "2026-11-28T11:44:43.329234+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+      "generated_at_utc": "2026-11-28T19:00:34.615663+00:00",
+      "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
       "probabilities": {
         "home": 0.3107144583374439,
         "draw": 0.23480122639448914,
@@ -870,7 +376,7 @@
       "away_history_matches": 549
     },
     {
-      "forecast_id": "553ebe6a8acf399ee63b227a",
+      "forecast_id": "cd8e5de53094f6cd60facc73",
       "fixture_id": "football-data.org:558824",
       "country": "Netherlands",
       "competition": "Eredivisie",
@@ -879,8 +385,8 @@
       "kickoff_utc": "2026-11-29T13:30:00+00:00",
       "home_team": "Feyenoord",
       "away_team": "Ajax",
-      "generated_at_utc": "2026-11-28T11:44:43.353367+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+      "generated_at_utc": "2026-11-28T19:00:34.638452+00:00",
+      "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
       "probabilities": {
         "home": 0.4617044493418383,
         "draw": 0.23008369976023677,
@@ -896,7 +402,7 @@
       "away_history_matches": 548
     },
     {
-      "forecast_id": "5e12c4520c726b3b7249ce6a",
+      "forecast_id": "6bcf1ecf6c1ded64cbecbb14",
       "fixture_id": "football-data.org:558509",
       "country": "Italy",
       "competition": "Serie A",
@@ -905,8 +411,8 @@
       "kickoff_utc": "2026-11-29T14:00:00+00:00",
       "home_team": "Sassuolo",
       "away_team": "Napoli",
-      "generated_at_utc": "2026-11-28T11:44:43.377357+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+      "generated_at_utc": "2026-11-28T19:00:34.661030+00:00",
+      "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
       "probabilities": {
         "home": 0.15151487038895564,
         "draw": 0.19670483911675699,
@@ -922,7 +428,7 @@
       "away_history_matches": 620
     },
     {
-      "forecast_id": "b2a0a2677caf3ace65120a68",
+      "forecast_id": "9471aa09afc9d4b63bb136a5",
       "fixture_id": "football-data.org:559619",
       "country": "France",
       "competition": "Ligue 1",
@@ -931,8 +437,8 @@
       "kickoff_utc": "2026-11-29T14:00:00+00:00",
       "home_team": "Auxerre",
       "away_team": "Marseille",
-      "generated_at_utc": "2026-11-28T11:44:43.401012+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+      "generated_at_utc": "2026-11-28T19:00:34.683587+00:00",
+      "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
       "probabilities": {
         "home": 0.26352169907985523,
         "draw": 0.243363201657201,
@@ -948,7 +454,7 @@
       "away_history_matches": 597
     },
     {
-      "forecast_id": "5c48db3ede892f67d9096af7",
+      "forecast_id": "b08f5a19f1bdef86b76ca0fd",
       "fixture_id": "football-data.org:560657",
       "country": "England",
       "competition": "Premier League",
@@ -957,8 +463,8 @@
       "kickoff_utc": "2026-11-29T14:05:00+00:00",
       "home_team": "Fulham",
       "away_team": "Bournemouth",
-      "generated_at_utc": "2026-11-28T11:44:43.424606+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+      "generated_at_utc": "2026-11-28T19:00:34.705987+00:00",
+      "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
       "probabilities": {
         "home": 0.3295986022920461,
         "draw": 0.25139644024555635,
@@ -974,7 +480,7 @@
       "away_history_matches": 675
     },
     {
-      "forecast_id": "241581466418723e57ad9db0",
+      "forecast_id": "dc3afec238e8a7929039e02a",
       "fixture_id": "football-data.org:560659",
       "country": "England",
       "competition": "Premier League",
@@ -983,8 +489,8 @@
       "kickoff_utc": "2026-11-29T14:05:00+00:00",
       "home_team": "Brighton",
       "away_team": "Newcastle",
-      "generated_at_utc": "2026-11-28T11:44:43.448247+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+      "generated_at_utc": "2026-11-28T19:00:34.728651+00:00",
+      "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
       "probabilities": {
         "home": 0.5658855726403501,
         "draw": 0.22847803277768877,
@@ -1000,7 +506,7 @@
       "away_history_matches": 627
     },
     {
-      "forecast_id": "391c35b09b438c6a290c20ff",
+      "forecast_id": "2ba250d13f52b1d9ec8d9650",
       "fixture_id": "football-data.org:560660",
       "country": "England",
       "competition": "Premier League",
@@ -1009,8 +515,8 @@
       "kickoff_utc": "2026-11-29T14:05:00+00:00",
       "home_team": "Sunderland",
       "away_team": "Tottenham",
-      "generated_at_utc": "2026-11-28T11:44:43.472032+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+      "generated_at_utc": "2026-11-28T19:00:34.751164+00:00",
+      "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
       "probabilities": {
         "home": 0.33468181120117585,
         "draw": 0.26681892450578343,
@@ -1026,7 +532,7 @@
       "away_history_matches": 619
     },
     {
-      "forecast_id": "0bb00190117d4ba544ee0e4a",
+      "forecast_id": "ecfcb6e4327c81b0c25bd8da",
       "fixture_id": "football-data.org:560661",
       "country": "England",
       "competition": "Premier League",
@@ -1035,8 +541,8 @@
       "kickoff_utc": "2026-11-29T14:05:00+00:00",
       "home_team": "Crystal Palace",
       "away_team": "Hull",
-      "generated_at_utc": "2026-11-28T11:44:43.495820+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+      "generated_at_utc": "2026-11-28T19:00:34.773605+00:00",
+      "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
       "probabilities": {
         "home": 0.3600196534830321,
         "draw": 0.2643000333244248,
@@ -1052,7 +558,7 @@
       "away_history_matches": 723
     },
     {
-      "forecast_id": "0d105028e279bea7f57e58ec",
+      "forecast_id": "0d33e5975810142b22b3b8ad",
       "fixture_id": "football-data.org:565873",
       "country": "Germany",
       "competition": "Bundesliga",
@@ -1061,8 +567,8 @@
       "kickoff_utc": "2026-11-29T14:30:00+00:00",
       "home_team": "Freiburg",
       "away_team": "RB Leipzig",
-      "generated_at_utc": "2026-11-28T11:44:43.519917+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+      "generated_at_utc": "2026-11-28T19:00:34.796321+00:00",
+      "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
       "probabilities": {
         "home": 0.35846476931150334,
         "draw": 0.23551503314236671,
@@ -1078,7 +584,7 @@
       "away_history_matches": 418
     },
     {
-      "forecast_id": "fac47968f3e30ebfc9597023",
+      "forecast_id": "7d6e046f3dda2ac81108e6a1",
       "fixture_id": "football-data.org:564766",
       "country": "Spain",
       "competition": "La Liga",
@@ -1087,8 +593,8 @@
       "kickoff_utc": "2026-11-29T15:15:00+00:00",
       "home_team": "La Coruna",
       "away_team": "Barcelona",
-      "generated_at_utc": "2026-11-28T11:44:43.543918+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+      "generated_at_utc": "2026-11-28T19:00:34.818804+00:00",
+      "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
       "probabilities": {
         "home": 0.06936149932110026,
         "draw": 0.11743599697527915,
@@ -1104,7 +610,7 @@
       "away_history_matches": 621
     },
     {
-      "forecast_id": "c999c94a904eb801cf71a0e5",
+      "forecast_id": "ed6cd26e7337823c3225d45a",
       "fixture_id": "football-data.org:558823",
       "country": "Netherlands",
       "competition": "Eredivisie",
@@ -1113,8 +619,8 @@
       "kickoff_utc": "2026-11-29T15:45:00+00:00",
       "home_team": "Zwolle",
       "away_team": "AZ Alkmaar",
-      "generated_at_utc": "2026-11-28T11:44:43.568136+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+      "generated_at_utc": "2026-11-28T19:00:34.841051+00:00",
+      "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
       "probabilities": {
         "home": 0.23242673515757234,
         "draw": 0.2193581917591375,
@@ -1130,7 +636,7 @@
       "away_history_matches": 548
     },
     {
-      "forecast_id": "03d5b80105fb0883a01adb07",
+      "forecast_id": "f00e7e12b87eb729f66b3730",
       "fixture_id": "football-data.org:559618",
       "country": "France",
       "competition": "Ligue 1",
@@ -1139,8 +645,8 @@
       "kickoff_utc": "2026-11-29T16:15:00+00:00",
       "home_team": "Toulouse",
       "away_team": "Rennes",
-      "generated_at_utc": "2026-11-28T11:44:43.591913+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+      "generated_at_utc": "2026-11-28T19:00:34.863356+00:00",
+      "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
       "probabilities": {
         "home": 0.3955869612741945,
         "draw": 0.24508972309244872,
@@ -1156,7 +662,7 @@
       "away_history_matches": 597
     },
     {
-      "forecast_id": "2d34cf14ec9480a39e471a54",
+      "forecast_id": "5210818bd199be87c35fd839",
       "fixture_id": "football-data.org:560654",
       "country": "England",
       "competition": "Premier League",
@@ -1165,8 +671,8 @@
       "kickoff_utc": "2026-11-29T16:30:00+00:00",
       "home_team": "Arsenal",
       "away_team": "Man City",
-      "generated_at_utc": "2026-11-28T11:44:43.615643+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+      "generated_at_utc": "2026-11-28T19:00:34.885485+00:00",
+      "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
       "probabilities": {
         "home": 0.4673122583794693,
         "draw": 0.2528935152919039,
@@ -1182,7 +688,7 @@
       "away_history_matches": 619
     },
     {
-      "forecast_id": "5feeb8c1da6e08f89885ebf7",
+      "forecast_id": "a047cfa220d138161d8a39c7",
       "fixture_id": "football-data.org:565871",
       "country": "Germany",
       "competition": "Bundesliga",
@@ -1191,8 +697,8 @@
       "kickoff_utc": "2026-11-29T16:30:00+00:00",
       "home_team": "Hoffenheim",
       "away_team": "Augsburg",
-      "generated_at_utc": "2026-11-28T11:44:43.639251+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+      "generated_at_utc": "2026-11-28T19:00:34.907881+00:00",
+      "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
       "probabilities": {
         "home": 0.44490451517769886,
         "draw": 0.2290298818501971,
@@ -1208,7 +714,7 @@
       "away_history_matches": 554
     },
     {
-      "forecast_id": "a15cbf0d50377c8ace3f9958",
+      "forecast_id": "9aff8fc45ae0620303b3ff60",
       "fixture_id": "football-data.org:558512",
       "country": "Italy",
       "competition": "Serie A",
@@ -1217,8 +723,8 @@
       "kickoff_utc": "2026-11-29T17:00:00+00:00",
       "home_team": "Roma",
       "away_team": "Monza",
-      "generated_at_utc": "2026-11-28T11:44:43.663187+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+      "generated_at_utc": "2026-11-28T19:00:34.930255+00:00",
+      "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
       "probabilities": {
         "home": 0.8236405493177983,
         "draw": 0.11276077782346654,
@@ -1234,7 +740,7 @@
       "away_history_matches": 240
     },
     {
-      "forecast_id": "30c08bc4efe6707d17e76e14",
+      "forecast_id": "e71759d49d6a4a1f8dcc14e1",
       "fixture_id": "football-data.org:564758",
       "country": "Spain",
       "competition": "La Liga",
@@ -1243,8 +749,8 @@
       "kickoff_utc": "2026-11-29T17:30:00+00:00",
       "home_team": "Celta",
       "away_team": "Villarreal",
-      "generated_at_utc": "2026-11-28T11:44:43.688011+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+      "generated_at_utc": "2026-11-28T19:00:34.952713+00:00",
+      "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
       "probabilities": {
         "home": 0.34444716158394706,
         "draw": 0.2709196753775612,
@@ -1260,7 +766,7 @@
       "away_history_matches": 625
     },
     {
-      "forecast_id": "5c37533b7cfa1463cc6128ce",
+      "forecast_id": "2ee23c708a07826b17c30dd4",
       "fixture_id": "football-data.org:567363",
       "country": "Portugal",
       "competition": "Primeira Liga",
@@ -1269,8 +775,8 @@
       "kickoff_utc": "2026-11-29T18:00:00+00:00",
       "home_team": "Gil Vicente",
       "away_team": "Estoril",
-      "generated_at_utc": "2026-11-28T11:44:43.712029+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+      "generated_at_utc": "2026-11-28T19:00:34.975006+00:00",
+      "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
       "probabilities": {
         "home": 0.5216567380857989,
         "draw": 0.26225140009020104,
@@ -1286,7 +792,7 @@
       "away_history_matches": 376
     },
     {
-      "forecast_id": "39186088ecb213c1eb6dd34c",
+      "forecast_id": "4a2ef28dc32c4d6002df7a3f",
       "fixture_id": "football-data.org:565872",
       "country": "Germany",
       "competition": "Bundesliga",
@@ -1295,8 +801,8 @@
       "kickoff_utc": "2026-11-29T18:30:00+00:00",
       "home_team": "Dortmund",
       "away_team": "Leverkusen",
-      "generated_at_utc": "2026-11-28T11:44:43.736046+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+      "generated_at_utc": "2026-11-28T19:00:34.997425+00:00",
+      "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
       "probabilities": {
         "home": 0.49590201859105665,
         "draw": 0.22633831861543874,
@@ -1312,7 +818,7 @@
       "away_history_matches": 554
     },
     {
-      "forecast_id": "1ce4fe0cb9e62ffca8dd57b0",
+      "forecast_id": "afd468d3f7a3cd369dbca114",
       "fixture_id": "football-data.org:555104",
       "country": "Brazil",
       "competition": "S\u00e9rie A",
@@ -1321,8 +827,8 @@
       "kickoff_utc": "2026-11-29T19:00:00+00:00",
       "home_team": "Coritiba",
       "away_team": "Flamengo RJ",
-      "generated_at_utc": "2026-11-28T11:44:43.759490+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+      "generated_at_utc": "2026-11-28T19:00:35.019688+00:00",
+      "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
       "probabilities": {
         "home": 0.15732254721728334,
         "draw": 0.21599761773544313,
@@ -1338,7 +844,7 @@
       "away_history_matches": 568
     },
     {
-      "forecast_id": "8c4b45fcaf095d28ec7809d2",
+      "forecast_id": "fce3af912e458130ce71e00d",
       "fixture_id": "football-data.org:555109",
       "country": "Brazil",
       "competition": "S\u00e9rie A",
@@ -1347,8 +853,8 @@
       "kickoff_utc": "2026-11-29T19:00:00+00:00",
       "home_team": "Vitoria",
       "away_team": "Santos",
-      "generated_at_utc": "2026-11-28T11:44:43.782882+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+      "generated_at_utc": "2026-11-28T19:00:35.042080+00:00",
+      "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
       "probabilities": {
         "home": 0.3951598377353558,
         "draw": 0.27464121116086493,
@@ -1364,7 +870,7 @@
       "away_history_matches": 530
     },
     {
-      "forecast_id": "24d227ed8821febce57963e5",
+      "forecast_id": "b347fd72ac22e7984de5c83d",
       "fixture_id": "football-data.org:558822",
       "country": "Netherlands",
       "competition": "Eredivisie",
@@ -1373,8 +879,8 @@
       "kickoff_utc": "2026-11-29T19:00:00+00:00",
       "home_team": "Nijmegen",
       "away_team": "Twente",
-      "generated_at_utc": "2026-11-28T11:44:43.806808+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+      "generated_at_utc": "2026-11-28T19:00:35.069610+00:00",
+      "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
       "probabilities": {
         "home": 0.26287378975230996,
         "draw": 0.22428180187731386,
@@ -1390,7 +896,7 @@
       "away_history_matches": 515
     },
     {
-      "forecast_id": "8c8b0a88dcde9973f4f88ea6",
+      "forecast_id": "369a159f40502e919714c7f9",
       "fixture_id": "football-data.org:558511",
       "country": "Italy",
       "competition": "Serie A",
@@ -1399,8 +905,8 @@
       "kickoff_utc": "2026-11-29T19:45:00+00:00",
       "home_team": "Como",
       "away_team": "Juventus",
-      "generated_at_utc": "2026-11-28T11:44:43.830635+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+      "generated_at_utc": "2026-11-28T19:00:35.095126+00:00",
+      "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
       "probabilities": {
         "home": 0.3753734001402028,
         "draw": 0.27707859910853905,
@@ -1416,7 +922,7 @@
       "away_history_matches": 620
     },
     {
-      "forecast_id": "189bb415a24f7b3f7704bdf0",
+      "forecast_id": "9d0c018d1106056a74be9226",
       "fixture_id": "football-data.org:559615",
       "country": "France",
       "competition": "Ligue 1",
@@ -1425,8 +931,8 @@
       "kickoff_utc": "2026-11-29T19:45:00+00:00",
       "home_team": "Lyon",
       "away_team": "Monaco",
-      "generated_at_utc": "2026-11-28T11:44:43.854519+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+      "generated_at_utc": "2026-11-28T19:00:35.118682+00:00",
+      "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
       "probabilities": {
         "home": 0.4762024592482619,
         "draw": 0.24081218119614992,
@@ -1442,7 +948,7 @@
       "away_history_matches": 597
     },
     {
-      "forecast_id": "909eb8b55bcaed9dabf5951a",
+      "forecast_id": "f3aad2c3dd97413008a076cd",
       "fixture_id": "football-data.org:564764",
       "country": "Spain",
       "competition": "La Liga",
@@ -1451,8 +957,8 @@
       "kickoff_utc": "2026-11-29T20:00:00+00:00",
       "home_team": "Sociedad",
       "away_team": "Sevilla",
-      "generated_at_utc": "2026-11-28T11:44:43.878164+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+      "generated_at_utc": "2026-11-28T19:00:35.141741+00:00",
+      "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
       "probabilities": {
         "home": 0.5052311069907238,
         "draw": 0.2406323472350903,
@@ -1468,7 +974,7 @@
       "away_history_matches": 621
     },
     {
-      "forecast_id": "a1fa8ef02bf88067a6815214",
+      "forecast_id": "dd057f6eec4ac6527cb8574e",
       "fixture_id": "football-data.org:567358",
       "country": "Portugal",
       "competition": "Primeira Liga",
@@ -1477,8 +983,8 @@
       "kickoff_utc": "2026-11-29T20:30:00+00:00",
       "home_team": "Porto",
       "away_team": "Sp Lisbon",
-      "generated_at_utc": "2026-11-28T11:44:43.901970+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+      "generated_at_utc": "2026-11-28T19:00:35.165056+00:00",
+      "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
       "probabilities": {
         "home": 0.46511916346171445,
         "draw": 0.2498631757817159,
@@ -1494,7 +1000,7 @@
       "away_history_matches": 539
     },
     {
-      "forecast_id": "4b6d8e520a9297120e9a6222",
+      "forecast_id": "29619df49e835299d8c5dd98",
       "fixture_id": "football-data.org:555103",
       "country": "Brazil",
       "competition": "S\u00e9rie A",
@@ -1503,8 +1009,8 @@
       "kickoff_utc": "2026-11-29T21:30:00+00:00",
       "home_team": "Corinthians",
       "away_team": "Gremio",
-      "generated_at_utc": "2026-11-28T11:44:43.925925+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+      "generated_at_utc": "2026-11-28T19:00:35.187591+00:00",
+      "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
       "probabilities": {
         "home": 0.47258031694477265,
         "draw": 0.2754347460676116,
@@ -1520,7 +1026,7 @@
       "away_history_matches": 530
     },
     {
-      "forecast_id": "4f347fe0de1cc51a7bc22268",
+      "forecast_id": "53a7ca00b3e9dc71f0910654",
       "fixture_id": "football-data.org:555106",
       "country": "Brazil",
       "competition": "S\u00e9rie A",
@@ -1529,8 +1035,8 @@
       "kickoff_utc": "2026-11-29T21:30:00+00:00",
       "home_team": "Internacional",
       "away_team": "Bragantino",
-      "generated_at_utc": "2026-11-28T11:44:43.954059+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+      "generated_at_utc": "2026-11-28T19:00:35.209862+00:00",
+      "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
       "probabilities": {
         "home": 0.43422006252754863,
         "draw": 0.27142717744514,
@@ -1546,7 +1052,7 @@
       "away_history_matches": 264
     },
     {
-      "forecast_id": "f112d624b45d5202d8522bd5",
+      "forecast_id": "da5921c2f7b6e8ff0568c509",
       "fixture_id": "football-data.org:555107",
       "country": "Brazil",
       "competition": "S\u00e9rie A",
@@ -1555,8 +1061,8 @@
       "kickoff_utc": "2026-11-29T21:30:00+00:00",
       "home_team": "Mirassol",
       "away_team": "Athletico-PR",
-      "generated_at_utc": "2026-11-28T11:44:43.978957+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+      "generated_at_utc": "2026-11-28T19:00:35.233911+00:00",
+      "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
       "probabilities": {
         "home": 0.451028022977971,
         "draw": 0.2637494053497537,
@@ -1572,7 +1078,7 @@
       "away_history_matches": 492
     },
     {
-      "forecast_id": "a5135ce51097a7ffe59a9ee2",
+      "forecast_id": "ae4607516acce3891127196c",
       "fixture_id": "football-data.org:555100",
       "country": "Brazil",
       "competition": "S\u00e9rie A",
@@ -1581,8 +1087,8 @@
       "kickoff_utc": "2026-11-29T22:30:00+00:00",
       "home_team": "Atletico-MG",
       "away_team": "Vasco",
-      "generated_at_utc": "2026-11-28T11:44:44.002678+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+      "generated_at_utc": "2026-11-28T19:00:35.256212+00:00",
+      "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
       "probabilities": {
         "home": 0.5157006260043525,
         "draw": 0.251232716712266,
@@ -1598,7 +1104,7 @@
       "away_history_matches": 416
     },
     {
-      "forecast_id": "127731d2ec1dae8bf26a2d8d",
+      "forecast_id": "256fdc1fd2fa0b3474e94fff",
       "fixture_id": "football-data.org:558516",
       "country": "Italy",
       "competition": "Serie A",
@@ -1607,15 +1113,15 @@
       "kickoff_utc": "2026-11-30T17:30:00+00:00",
       "home_team": "Lecce",
       "away_team": "Atalanta",
-      "generated_at_utc": "2026-11-28T11:44:44.026462+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+      "generated_at_utc": "2026-11-28T19:00:35.278922+00:00",
+      "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
       "probabilities": {
-        "home": 0.19712687418524774,
-        "draw": 0.21988748011874126,
-        "away": 0.582985645696011,
-        "home_or_draw": 0.41701435430398903,
-        "home_or_away": 0.7801125198812587,
-        "draw_or_away": 0.8028731258147522
+        "home": 0.197126769690988,
+        "draw": 0.21988738023313267,
+        "away": 0.5829858500758793,
+        "home_or_draw": 0.41701414992412067,
+        "home_or_away": 0.7801126197668673,
+        "draw_or_away": 0.802873230309012
       },
       "predicted_result": "A",
       "highest_probability_double_chance": "X2",
@@ -1624,7 +1130,7 @@
       "away_history_matches": 624
     },
     {
-      "forecast_id": "38e0dbdf31186ab49002a946",
+      "forecast_id": "24aae2929d27b8b5d11828e1",
       "fixture_id": "football-data.org:558510",
       "country": "Italy",
       "competition": "Serie A",
@@ -1633,15 +1139,15 @@
       "kickoff_utc": "2026-11-30T19:45:00+00:00",
       "home_team": "Cagliari",
       "away_team": "Milan",
-      "generated_at_utc": "2026-11-28T11:44:44.050245+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+      "generated_at_utc": "2026-11-28T19:00:35.301741+00:00",
+      "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
       "probabilities": {
-        "home": 0.19490492486897135,
-        "draw": 0.21860082820493867,
-        "away": 0.58649424692609,
-        "home_or_draw": 0.41350575307391,
-        "home_or_away": 0.7813991717950614,
-        "draw_or_away": 0.8050950751310286
+        "home": 0.19490482047532715,
+        "draw": 0.21860072783500095,
+        "away": 0.5864944516896718,
+        "home_or_draw": 0.4135055483103281,
+        "home_or_away": 0.7813992721649989,
+        "draw_or_away": 0.8050951795246728
       },
       "predicted_result": "A",
       "highest_probability_double_chance": "X2",
@@ -1650,7 +1156,7 @@
       "away_history_matches": 620
     },
     {
-      "forecast_id": "a8a78a8a67b612934ded24ba",
+      "forecast_id": "3f648d9085b14b520263df51",
       "fixture_id": "football-data.org:564763",
       "country": "Spain",
       "competition": "La Liga",
@@ -1659,15 +1165,15 @@
       "kickoff_utc": "2026-11-30T20:00:00+00:00",
       "home_team": "Espanol",
       "away_team": "Getafe",
-      "generated_at_utc": "2026-11-28T11:44:44.074225+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+      "generated_at_utc": "2026-11-28T19:00:35.324529+00:00",
+      "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
       "probabilities": {
-        "home": 0.48501132477427394,
-        "draw": 0.2772892673915306,
-        "away": 0.2376994078341954,
-        "home_or_draw": 0.7623005921658046,
-        "home_or_away": 0.7227107326084694,
-        "draw_or_away": 0.514988675225726
+        "home": 0.485010590930904,
+        "draw": 0.27728800763788175,
+        "away": 0.2377014014312143,
+        "home_or_draw": 0.7622985985687858,
+        "home_or_away": 0.7227119923621182,
+        "draw_or_away": 0.5149894090690961
       },
       "predicted_result": "H",
       "highest_probability_double_chance": "1X",
@@ -1676,7 +1182,7 @@
       "away_history_matches": 625
     },
     {
-      "forecast_id": "019339b3ce2046c164de1358",
+      "forecast_id": "baefc40116f94b3ca68bfa62",
       "fixture_id": "football-data.org:567359",
       "country": "Portugal",
       "competition": "Primeira Liga",
@@ -1685,15 +1191,15 @@
       "kickoff_utc": "2026-11-30T20:15:00+00:00",
       "home_team": "Casa Pia",
       "away_team": "Sp Braga",
-      "generated_at_utc": "2026-11-28T11:44:44.098036+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+      "generated_at_utc": "2026-11-28T19:00:35.347397+00:00",
+      "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
       "probabilities": {
-        "home": 0.17599303153497062,
-        "draw": 0.23989019322956598,
-        "away": 0.5841167752354633,
-        "home_or_draw": 0.4158832247645366,
-        "home_or_away": 0.7601098067704339,
-        "draw_or_away": 0.8240069684650293
+        "home": 0.17599212038568424,
+        "draw": 0.2398934403673995,
+        "away": 0.5841144392469162,
+        "home_or_draw": 0.41588556075308375,
+        "home_or_away": 0.7601065596326004,
+        "draw_or_away": 0.8240078796143158
       },
       "predicted_result": "A",
       "highest_probability_double_chance": "X2",
@@ -1702,7 +1208,7 @@
       "away_history_matches": 539
     },
     {
-      "forecast_id": "d3997d73de92c6b20309f48e",
+      "forecast_id": "3cac83c7b414ed10ebc244a2",
       "fixture_id": "football-data.org:567360",
       "country": "Portugal",
       "competition": "Primeira Liga",
@@ -1711,15 +1217,15 @@
       "kickoff_utc": "2026-11-30T20:15:00+00:00",
       "home_team": "Benfica",
       "away_team": "Famalicao",
-      "generated_at_utc": "2026-11-28T11:44:44.121951+00:00",
-      "data_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+      "generated_at_utc": "2026-11-28T19:00:35.370354+00:00",
+      "data_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
       "probabilities": {
-        "home": 0.7389277825244674,
-        "draw": 0.1620627445574526,
-        "away": 0.09900947291808,
-        "home_or_draw": 0.9009905270819201,
-        "home_or_away": 0.8379372554425475,
-        "draw_or_away": 0.2610722174755326
+        "home": 0.738921336200639,
+        "draw": 0.16206720891803175,
+        "away": 0.09901145488132918,
+        "home_or_draw": 0.9009885451186708,
+        "home_or_away": 0.8379327910819683,
+        "draw_or_away": 0.26107866379936095
       },
       "predicted_result": "H",
       "highest_probability_double_chance": "1X",
@@ -1730,13 +1236,13 @@
   ],
   "performance": {
     "status": "active",
-    "scored_matches": 331,
+    "scored_matches": 344,
     "metrics": {
-      "matches": 331,
-      "log_loss": 0.9698486000792214,
-      "brier_score": 0.5724385341846214,
-      "accuracy": 0.5649546827794562,
-      "selected_double_chance_success": 0.7945619335347432,
+      "matches": 344,
+      "log_loss": 0.9711088836760058,
+      "brier_score": 0.5735621963077882,
+      "accuracy": 0.5726744186046512,
+      "selected_double_chance_success": 0.7994186046511628,
       "draw_calibration": [
         {
           "lower": 0.0,
@@ -1748,16 +1254,16 @@
         {
           "lower": 0.1,
           "upper": 0.2,
-          "matches": 42,
-          "mean_predicted_draw": 0.15943877751109628,
-          "observed_draw_rate": 0.09523809523809523
+          "matches": 43,
+          "mean_predicted_draw": 0.15819994176273655,
+          "observed_draw_rate": 0.11627906976744186
         },
         {
           "lower": 0.2,
           "upper": 0.3,
-          "matches": 283,
-          "mean_predicted_draw": 0.24665814753313406,
-          "observed_draw_rate": 0.21201413427561838
+          "matches": 295,
+          "mean_predicted_draw": 0.24655138410422142,
+          "observed_draw_rate": 0.20677966101694914
         },
         {
           "lower": 0.3,
@@ -1811,19 +1317,19 @@
       ],
       "double_chance_markets": {
         "1X": {
-          "matches": 331,
-          "outcome_frequency": 0.6706948640483383,
-          "binary_brier": 0.19014388314833436
+          "matches": 344,
+          "outcome_frequency": 0.6686046511627907,
+          "binary_brier": 0.19214556764286758
         },
         "12": {
-          "matches": 331,
-          "outcome_frequency": 0.8036253776435045,
-          "binary_brier": 0.1576274750219367
+          "matches": 344,
+          "outcome_frequency": 0.8052325581395349,
+          "binary_brier": 0.15753239886046083
         },
         "X2": {
-          "matches": 331,
-          "outcome_frequency": 0.525679758308157,
-          "binary_brier": 0.22466717601435032
+          "matches": 344,
+          "outcome_frequency": 0.5261627906976745,
+          "binary_brier": 0.2238842298044598
         }
       }
     },
@@ -1875,19 +1381,19 @@
         "started_at_utc": "2026-10-24T16:57:02.891358+00:00"
       }
     ],
-    "results_observed_at_utc": "2026-11-28T11:43:08.410337+00:00",
+    "results_observed_at_utc": "2026-11-28T18:58:59.633557+00:00",
     "minimum_public_lead_hours": 2,
     "kickoff_basis": "provider recorded kickoff UTC, not independently measured actual start",
     "coverage": {
-      "monitored_matches": 426,
-      "verified_completed_matches": 362,
-      "scored_completed_fraction": 0.914364640883978,
+      "monitored_matches": 439,
+      "verified_completed_matches": 382,
+      "scored_completed_fraction": 0.900523560209424,
       "counts": {
-        "unscored_timing": 31,
-        "scored": 331,
-        "awaiting_result": 64
+        "unscored_timing": 38,
+        "scored": 344,
+        "awaiting_result": 57
       },
-      "timing_eligible_matches": 394
+      "timing_eligible_matches": 397
     },
     "by_competition": [
       {
@@ -1998,11 +1504,11 @@
           "E0"
         ],
         "metrics": {
-          "matches": 37,
-          "log_loss": 1.0707020284124542,
-          "brier_score": 0.6489069368579818,
-          "accuracy": 0.5135135135135135,
-          "selected_double_chance_success": 0.7567567567567568,
+          "matches": 39,
+          "log_loss": 1.057164936469105,
+          "brier_score": 0.6393095104945069,
+          "accuracy": 0.5384615384615384,
+          "selected_double_chance_success": 0.7692307692307693,
           "draw_calibration": [
             {
               "lower": 0.0,
@@ -2021,9 +1527,9 @@
             {
               "lower": 0.2,
               "upper": 0.3,
-              "matches": 35,
-              "mean_predicted_draw": 0.24784394454425507,
-              "observed_draw_rate": 0.22857142857142856
+              "matches": 37,
+              "mean_predicted_draw": 0.24768201733781936,
+              "observed_draw_rate": 0.21621621621621623
             },
             {
               "lower": 0.3,
@@ -2077,19 +1583,19 @@
           ],
           "double_chance_markets": {
             "1X": {
-              "matches": 37,
-              "outcome_frequency": 0.7567567567567568,
-              "binary_brier": 0.19961962088573512
+              "matches": 39,
+              "outcome_frequency": 0.7435897435897436,
+              "binary_brier": 0.20073347801734737
             },
             "12": {
-              "matches": 37,
-              "outcome_frequency": 0.7567567567567568,
-              "binary_brier": 0.18519992119774065
+              "matches": 39,
+              "outcome_frequency": 0.7692307692307693,
+              "binary_brier": 0.17877814367985884
             },
             "X2": {
-              "matches": 37,
-              "outcome_frequency": 0.4864864864864865,
-              "binary_brier": 0.26408739477450616
+              "matches": 39,
+              "outcome_frequency": 0.48717948717948717,
+              "binary_brier": 0.2597978887973007
             }
           }
         }
@@ -2202,11 +1708,11 @@
           "F1"
         ],
         "metrics": {
-          "matches": 35,
-          "log_loss": 0.9970342304801619,
-          "brier_score": 0.5959211211113608,
-          "accuracy": 0.5142857142857142,
-          "selected_double_chance_success": 0.8571428571428571,
+          "matches": 36,
+          "log_loss": 0.9846067950923943,
+          "brier_score": 0.5868388157525226,
+          "accuracy": 0.5277777777777778,
+          "selected_double_chance_success": 0.8611111111111112,
           "draw_calibration": [
             {
               "lower": 0.0,
@@ -2225,9 +1731,9 @@
             {
               "lower": 0.2,
               "upper": 0.3,
-              "matches": 31,
-              "mean_predicted_draw": 0.24635152449492842,
-              "observed_draw_rate": 0.25806451612903225
+              "matches": 32,
+              "mean_predicted_draw": 0.24586907468267327,
+              "observed_draw_rate": 0.25
             },
             {
               "lower": 0.3,
@@ -2281,19 +1787,19 @@
           ],
           "double_chance_markets": {
             "1X": {
-              "matches": 35,
-              "outcome_frequency": 0.6857142857142857,
-              "binary_brier": 0.1926305443945758
+              "matches": 36,
+              "outcome_frequency": 0.6666666666666666,
+              "binary_brier": 0.19224633310504624
             },
             "12": {
-              "matches": 35,
-              "outcome_frequency": 0.7714285714285715,
-              "binary_brier": 0.17614449720512965
+              "matches": 36,
+              "outcome_frequency": 0.7777777777777778,
+              "binary_brier": 0.17273272988939234
             },
             "X2": {
-              "matches": 35,
-              "outcome_frequency": 0.5428571428571428,
-              "binary_brier": 0.22714607951165533
+              "matches": 36,
+              "outcome_frequency": 0.5555555555555556,
+              "binary_brier": 0.22185975275808406
             }
           }
         }
@@ -2304,11 +1810,11 @@
           "D1"
         ],
         "metrics": {
-          "matches": 30,
-          "log_loss": 0.9505093415711184,
-          "brier_score": 0.55456856364807,
-          "accuracy": 0.6,
-          "selected_double_chance_success": 0.8333333333333334,
+          "matches": 34,
+          "log_loss": 0.9694562961431369,
+          "brier_score": 0.5693238776596539,
+          "accuracy": 0.6176470588235294,
+          "selected_double_chance_success": 0.8529411764705882,
           "draw_calibration": [
             {
               "lower": 0.0,
@@ -2320,219 +1826,15 @@
             {
               "lower": 0.1,
               "upper": 0.2,
-              "matches": 8,
-              "mean_predicted_draw": 0.1744297766142575,
-              "observed_draw_rate": 0.125
-            },
-            {
-              "lower": 0.2,
-              "upper": 0.3,
-              "matches": 21,
-              "mean_predicted_draw": 0.22968307642345615,
-              "observed_draw_rate": 0.23809523809523808
-            },
-            {
-              "lower": 0.3,
-              "upper": 0.4,
-              "matches": 0,
-              "mean_predicted_draw": null,
-              "observed_draw_rate": null
-            },
-            {
-              "lower": 0.4,
-              "upper": 0.5,
-              "matches": 0,
-              "mean_predicted_draw": null,
-              "observed_draw_rate": null
-            },
-            {
-              "lower": 0.5,
-              "upper": 0.6,
-              "matches": 0,
-              "mean_predicted_draw": null,
-              "observed_draw_rate": null
-            },
-            {
-              "lower": 0.6,
-              "upper": 0.7,
-              "matches": 0,
-              "mean_predicted_draw": null,
-              "observed_draw_rate": null
-            },
-            {
-              "lower": 0.7,
-              "upper": 0.8,
-              "matches": 0,
-              "mean_predicted_draw": null,
-              "observed_draw_rate": null
-            },
-            {
-              "lower": 0.8,
-              "upper": 0.9,
-              "matches": 0,
-              "mean_predicted_draw": null,
-              "observed_draw_rate": null
-            },
-            {
-              "lower": 0.9,
-              "upper": 1.0,
-              "matches": 0,
-              "mean_predicted_draw": null,
-              "observed_draw_rate": null
-            }
-          ],
-          "double_chance_markets": {
-            "1X": {
-              "matches": 30,
-              "outcome_frequency": 0.7,
-              "binary_brier": 0.14121530936092738
-            },
-            "12": {
-              "matches": 30,
-              "outcome_frequency": 0.7666666666666667,
-              "binary_brier": 0.1852069386443708
-            },
-            "X2": {
-              "matches": 30,
-              "outcome_frequency": 0.5333333333333333,
-              "binary_brier": 0.22814631564277166
-            }
-          }
-        }
-      },
-      {
-        "group": [
-          "Italy",
-          "I1"
-        ],
-        "metrics": {
-          "matches": 46,
-          "log_loss": 0.8722350039199528,
-          "brier_score": 0.5048009435362644,
-          "accuracy": 0.6521739130434783,
-          "selected_double_chance_success": 0.8260869565217391,
-          "draw_calibration": [
-            {
-              "lower": 0.0,
-              "upper": 0.1,
-              "matches": 0,
-              "mean_predicted_draw": null,
-              "observed_draw_rate": null
-            },
-            {
-              "lower": 0.1,
-              "upper": 0.2,
-              "matches": 6,
-              "mean_predicted_draw": 0.15868886482615513,
-              "observed_draw_rate": 0.0
-            },
-            {
-              "lower": 0.2,
-              "upper": 0.3,
-              "matches": 40,
-              "mean_predicted_draw": 0.24267520665791018,
-              "observed_draw_rate": 0.225
-            },
-            {
-              "lower": 0.3,
-              "upper": 0.4,
-              "matches": 0,
-              "mean_predicted_draw": null,
-              "observed_draw_rate": null
-            },
-            {
-              "lower": 0.4,
-              "upper": 0.5,
-              "matches": 0,
-              "mean_predicted_draw": null,
-              "observed_draw_rate": null
-            },
-            {
-              "lower": 0.5,
-              "upper": 0.6,
-              "matches": 0,
-              "mean_predicted_draw": null,
-              "observed_draw_rate": null
-            },
-            {
-              "lower": 0.6,
-              "upper": 0.7,
-              "matches": 0,
-              "mean_predicted_draw": null,
-              "observed_draw_rate": null
-            },
-            {
-              "lower": 0.7,
-              "upper": 0.8,
-              "matches": 0,
-              "mean_predicted_draw": null,
-              "observed_draw_rate": null
-            },
-            {
-              "lower": 0.8,
-              "upper": 0.9,
-              "matches": 0,
-              "mean_predicted_draw": null,
-              "observed_draw_rate": null
-            },
-            {
-              "lower": 0.9,
-              "upper": 1.0,
-              "matches": 0,
-              "mean_predicted_draw": null,
-              "observed_draw_rate": null
-            }
-          ],
-          "double_chance_markets": {
-            "1X": {
-              "matches": 46,
-              "outcome_frequency": 0.6521739130434783,
-              "binary_brier": 0.17197004007779038
-            },
-            "12": {
-              "matches": 46,
-              "outcome_frequency": 0.8043478260869565,
-              "binary_brier": 0.15408798639233695
-            },
-            "X2": {
-              "matches": 46,
-              "outcome_frequency": 0.5434782608695652,
-              "binary_brier": 0.17874291706613704
-            }
-          }
-        }
-      },
-      {
-        "group": [
-          "Netherlands",
-          "N1"
-        ],
-        "metrics": {
-          "matches": 34,
-          "log_loss": 1.0394061616604582,
-          "brier_score": 0.6233874950339411,
-          "accuracy": 0.47058823529411764,
-          "selected_double_chance_success": 0.7647058823529411,
-          "draw_calibration": [
-            {
-              "lower": 0.0,
-              "upper": 0.1,
-              "matches": 4,
-              "mean_predicted_draw": 0.0754149910736758,
-              "observed_draw_rate": 0.0
-            },
-            {
-              "lower": 0.1,
-              "upper": 0.2,
-              "matches": 6,
-              "mean_predicted_draw": 0.15017952463678907,
-              "observed_draw_rate": 0.3333333333333333
+              "matches": 9,
+              "mean_predicted_draw": 0.1668452281384098,
+              "observed_draw_rate": 0.2222222222222222
             },
             {
               "lower": 0.2,
               "upper": 0.3,
               "matches": 24,
-              "mean_predicted_draw": 0.22667441454622927,
+              "mean_predicted_draw": 0.23072739771140474,
               "observed_draw_rate": 0.20833333333333334
             },
             {
@@ -2588,18 +1890,222 @@
           "double_chance_markets": {
             "1X": {
               "matches": 34,
-              "outcome_frequency": 0.5588235294117647,
-              "binary_brier": 0.21876033491976066
+              "outcome_frequency": 0.7352941176470589,
+              "binary_brier": 0.15210092281282808
             },
             "12": {
               "matches": 34,
-              "outcome_frequency": 0.7941176470588235,
-              "binary_brier": 0.16428687176116602
+              "outcome_frequency": 0.7647058823529411,
+              "binary_brier": 0.19193501296079557
             },
             "X2": {
               "matches": 34,
-              "outcome_frequency": 0.6470588235294118,
-              "binary_brier": 0.2403402883530145
+              "outcome_frequency": 0.5,
+              "binary_brier": 0.22528794188603019
+            }
+          }
+        }
+      },
+      {
+        "group": [
+          "Italy",
+          "I1"
+        ],
+        "metrics": {
+          "matches": 47,
+          "log_loss": 0.8667690183373197,
+          "brier_score": 0.5008001977875202,
+          "accuracy": 0.6595744680851063,
+          "selected_double_chance_success": 0.8297872340425532,
+          "draw_calibration": [
+            {
+              "lower": 0.0,
+              "upper": 0.1,
+              "matches": 0,
+              "mean_predicted_draw": null,
+              "observed_draw_rate": null
+            },
+            {
+              "lower": 0.1,
+              "upper": 0.2,
+              "matches": 6,
+              "mean_predicted_draw": 0.15868886482615513,
+              "observed_draw_rate": 0.0
+            },
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "matches": 41,
+              "mean_predicted_draw": 0.24234236993273203,
+              "observed_draw_rate": 0.21951219512195122
+            },
+            {
+              "lower": 0.3,
+              "upper": 0.4,
+              "matches": 0,
+              "mean_predicted_draw": null,
+              "observed_draw_rate": null
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "matches": 0,
+              "mean_predicted_draw": null,
+              "observed_draw_rate": null
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.6,
+              "matches": 0,
+              "mean_predicted_draw": null,
+              "observed_draw_rate": null
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.7,
+              "matches": 0,
+              "mean_predicted_draw": null,
+              "observed_draw_rate": null
+            },
+            {
+              "lower": 0.7,
+              "upper": 0.8,
+              "matches": 0,
+              "mean_predicted_draw": null,
+              "observed_draw_rate": null
+            },
+            {
+              "lower": 0.8,
+              "upper": 0.9,
+              "matches": 0,
+              "mean_predicted_draw": null,
+              "observed_draw_rate": null
+            },
+            {
+              "lower": 0.9,
+              "upper": 1.0,
+              "matches": 0,
+              "mean_predicted_draw": null,
+              "observed_draw_rate": null
+            }
+          ],
+          "double_chance_markets": {
+            "1X": {
+              "matches": 47,
+              "outcome_frequency": 0.6595744680851063,
+              "binary_brier": 0.16944163763874107
+            },
+            "12": {
+              "matches": 47,
+              "outcome_frequency": 0.8085106382978723,
+              "binary_brier": 0.15192556620227002
+            },
+            "X2": {
+              "matches": 47,
+              "outcome_frequency": 0.5319148936170213,
+              "binary_brier": 0.17943299394650908
+            }
+          }
+        }
+      },
+      {
+        "group": [
+          "Netherlands",
+          "N1"
+        ],
+        "metrics": {
+          "matches": 35,
+          "log_loss": 1.0370219962093647,
+          "brier_score": 0.6220559966778472,
+          "accuracy": 0.4857142857142857,
+          "selected_double_chance_success": 0.7714285714285715,
+          "draw_calibration": [
+            {
+              "lower": 0.0,
+              "upper": 0.1,
+              "matches": 4,
+              "mean_predicted_draw": 0.0754149910736758,
+              "observed_draw_rate": 0.0
+            },
+            {
+              "lower": 0.1,
+              "upper": 0.2,
+              "matches": 6,
+              "mean_predicted_draw": 0.15017952463678907,
+              "observed_draw_rate": 0.3333333333333333
+            },
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "matches": 25,
+              "mean_predicted_draw": 0.22732335974267937,
+              "observed_draw_rate": 0.2
+            },
+            {
+              "lower": 0.3,
+              "upper": 0.4,
+              "matches": 0,
+              "mean_predicted_draw": null,
+              "observed_draw_rate": null
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "matches": 0,
+              "mean_predicted_draw": null,
+              "observed_draw_rate": null
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.6,
+              "matches": 0,
+              "mean_predicted_draw": null,
+              "observed_draw_rate": null
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.7,
+              "matches": 0,
+              "mean_predicted_draw": null,
+              "observed_draw_rate": null
+            },
+            {
+              "lower": 0.7,
+              "upper": 0.8,
+              "matches": 0,
+              "mean_predicted_draw": null,
+              "observed_draw_rate": null
+            },
+            {
+              "lower": 0.8,
+              "upper": 0.9,
+              "matches": 0,
+              "mean_predicted_draw": null,
+              "observed_draw_rate": null
+            },
+            {
+              "lower": 0.9,
+              "upper": 1.0,
+              "matches": 0,
+              "mean_predicted_draw": null,
+              "observed_draw_rate": null
+            }
+          ],
+          "double_chance_markets": {
+            "1X": {
+              "matches": 35,
+              "outcome_frequency": 0.5714285714285714,
+              "binary_brier": 0.21647789324592767
+            },
+            "12": {
+              "matches": 35,
+              "outcome_frequency": 0.8,
+              "binary_brier": 0.16127865999659755
+            },
+            "X2": {
+              "matches": 35,
+              "outcome_frequency": 0.6285714285714286,
+              "binary_brier": 0.244299443435322
             }
           }
         }
@@ -2610,11 +2116,11 @@
           "P1"
         ],
         "metrics": {
-          "matches": 23,
-          "log_loss": 0.8309954560490375,
-          "brier_score": 0.46191540960490957,
-          "accuracy": 0.6956521739130435,
-          "selected_double_chance_success": 0.8260869565217391,
+          "matches": 25,
+          "log_loss": 0.8583173049917369,
+          "brier_score": 0.48377842313253083,
+          "accuracy": 0.68,
+          "selected_double_chance_success": 0.84,
           "draw_calibration": [
             {
               "lower": 0.0,
@@ -2633,9 +2139,9 @@
             {
               "lower": 0.2,
               "upper": 0.3,
-              "matches": 17,
-              "mean_predicted_draw": 0.2549671163720306,
-              "observed_draw_rate": 0.11764705882352941
+              "matches": 19,
+              "mean_predicted_draw": 0.2563095497846818,
+              "observed_draw_rate": 0.15789473684210525
             },
             {
               "lower": 0.3,
@@ -2689,19 +2195,19 @@
           ],
           "double_chance_markets": {
             "1X": {
-              "matches": 23,
-              "outcome_frequency": 0.4782608695652174,
-              "binary_brier": 0.194746086412866
+              "matches": 25,
+              "outcome_frequency": 0.48,
+              "binary_brier": 0.19618357886927118
             },
             "12": {
-              "matches": 23,
-              "outcome_frequency": 0.9130434782608695,
-              "binary_brier": 0.09220380049796732
+              "matches": 25,
+              "outcome_frequency": 0.88,
+              "binary_brier": 0.11052414772318002
             },
             "X2": {
-              "matches": 23,
-              "outcome_frequency": 0.6086956521739131,
-              "binary_brier": 0.17496552269407625
+              "matches": 25,
+              "outcome_frequency": 0.64,
+              "binary_brier": 0.17707069654007968
             }
           }
         }
@@ -2712,11 +2218,11 @@
           "SP1"
         ],
         "metrics": {
-          "matches": 37,
-          "log_loss": 0.926332519909646,
-          "brier_score": 0.5434650826779027,
-          "accuracy": 0.5675675675675675,
-          "selected_double_chance_success": 0.7837837837837838,
+          "matches": 39,
+          "log_loss": 0.9433385527594558,
+          "brier_score": 0.5553862657901488,
+          "accuracy": 0.5641025641025641,
+          "selected_double_chance_success": 0.7692307692307693,
           "draw_calibration": [
             {
               "lower": 0.0,
@@ -2735,9 +2241,9 @@
             {
               "lower": 0.2,
               "upper": 0.3,
-              "matches": 31,
-              "mean_predicted_draw": 0.2499235298328443,
-              "observed_draw_rate": 0.22580645161290322
+              "matches": 33,
+              "mean_predicted_draw": 0.2495133914419624,
+              "observed_draw_rate": 0.21212121212121213
             },
             {
               "lower": 0.3,
@@ -2791,19 +2297,19 @@
           ],
           "double_chance_markets": {
             "1X": {
-              "matches": 37,
-              "outcome_frequency": 0.6486486486486487,
-              "binary_brier": 0.19305749448140502
+              "matches": 39,
+              "outcome_frequency": 0.6153846153846154,
+              "binary_brier": 0.2084535142092725
             },
             "12": {
-              "matches": 37,
-              "outcome_frequency": 0.8108108108108109,
-              "binary_brier": 0.14858552374525147
+              "matches": 39,
+              "outcome_frequency": 0.8205128205128205,
+              "binary_brier": 0.14403568463724278
             },
             "X2": {
-              "matches": 37,
-              "outcome_frequency": 0.5405405405405406,
-              "binary_brier": 0.20182206445124623
+              "matches": 39,
+              "outcome_frequency": 0.5641025641025641,
+              "binary_brier": 0.20289706694363366
             }
           }
         }
@@ -3017,11 +2523,11 @@
           "poisson-20261101T094559791860Z-b9e4f90e"
         ],
         "metrics": {
-          "matches": 215,
-          "log_loss": 0.9788901796192093,
-          "brier_score": 0.5790983084979162,
-          "accuracy": 0.5627906976744186,
-          "selected_double_chance_success": 0.8,
+          "matches": 228,
+          "log_loss": 0.9802761314756742,
+          "brier_score": 0.5804139343939536,
+          "accuracy": 0.5745614035087719,
+          "selected_double_chance_success": 0.8070175438596491,
           "draw_calibration": [
             {
               "lower": 0.0,
@@ -3033,16 +2539,16 @@
             {
               "lower": 0.1,
               "upper": 0.2,
-              "matches": 27,
-              "mean_predicted_draw": 0.15948295234405702,
-              "observed_draw_rate": 0.07407407407407407
+              "matches": 28,
+              "mean_predicted_draw": 0.1575788769150417,
+              "observed_draw_rate": 0.10714285714285714
             },
             {
               "lower": 0.2,
               "upper": 0.3,
-              "matches": 184,
-              "mean_predicted_draw": 0.2478100309872441,
-              "observed_draw_rate": 0.21739130434782608
+              "matches": 196,
+              "mean_predicted_draw": 0.24757881765572096,
+              "observed_draw_rate": 0.20918367346938777
             },
             {
               "lower": 0.3,
@@ -3096,19 +2602,19 @@
           ],
           "double_chance_markets": {
             "1X": {
-              "matches": 215,
-              "outcome_frequency": 0.6558139534883721,
-              "binary_brier": 0.19811898877058215
+              "matches": 228,
+              "outcome_frequency": 0.6535087719298246,
+              "binary_brier": 0.2006843532136971
             },
             "12": {
-              "matches": 215,
-              "outcome_frequency": 0.8,
-              "binary_brier": 0.1599091201556552
+              "matches": 228,
+              "outcome_frequency": 0.8026315789473685,
+              "binary_brier": 0.159635578110541
             },
             "X2": {
-              "matches": 215,
-              "outcome_frequency": 0.5441860465116279,
-              "binary_brier": 0.22107019957167878
+              "matches": 228,
+              "outcome_frequency": 0.543859649122807,
+              "binary_brier": 0.22009400306971555
             }
           }
         }
@@ -14897,16 +14403,55 @@
         "double_chance_correct": 1
       },
       {
+        "fixture_id": "football-data.org:561969",
+        "country": "England",
+        "competition_code": "E1",
+        "home_team": "Blackburn",
+        "away_team": "Charlton",
+        "kickoff_utc": "2026-11-28T12:30:00+00:00",
+        "provider_status": "SCHEDULED",
+        "timing_eligible": false,
+        "forecast_id": null,
+        "status": "awaiting_result",
+        "reason": "no_eligible_two_hour_publication"
+      },
+      {
+        "fixture_id": "football-data.org:561972",
+        "country": "England",
+        "competition_code": "E1",
+        "home_team": "Lincoln",
+        "away_team": "Wolves",
+        "kickoff_utc": "2026-11-28T12:30:00+00:00",
+        "provider_status": "SCHEDULED",
+        "timing_eligible": false,
+        "forecast_id": null,
+        "status": "awaiting_result",
+        "reason": "no_eligible_two_hour_publication"
+      },
+      {
+        "fixture_id": "football-data.org:561973",
+        "country": "England",
+        "competition_code": "E1",
+        "home_team": "Preston",
+        "away_team": "Norwich",
+        "kickoff_utc": "2026-11-28T12:30:00+00:00",
+        "provider_status": "SCHEDULED",
+        "timing_eligible": false,
+        "forecast_id": null,
+        "status": "awaiting_result",
+        "reason": "no_eligible_two_hour_publication"
+      },
+      {
         "fixture_id": "football-data.org:564760",
         "country": "Spain",
         "competition_code": "SP1",
         "home_team": "Betis",
         "away_team": "Vallecano",
         "kickoff_utc": "2026-11-28T13:00:00+00:00",
-        "provider_status": "TIMED",
+        "provider_status": "FINISHED",
         "timing_eligible": true,
         "forecast_id": "bf436c62f468b34020a8ecff",
-        "status": "awaiting_result",
+        "status": "scored",
         "reason": null,
         "generated_at_utc": "2026-11-27T20:00:32.032877+00:00",
         "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
@@ -14920,7 +14465,15 @@
           "home_or_draw": 0.809918409947198,
           "home_or_away": 0.78402280775531,
           "draw_or_away": 0.4060587822974921
-        }
+        },
+        "actual_result": "A",
+        "home_goals": 0,
+        "away_goals": 1,
+        "result_verified_at_utc": "2026-11-28T18:57:49.622245+00:00",
+        "log_loss": 1.6603018776660665,
+        "brier_score": 1.0553801484272352,
+        "outcome_correct": 0,
+        "double_chance_correct": 0
       },
       {
         "fixture_id": "football-data.org:558513",
@@ -14929,13 +14482,13 @@
         "home_team": "Frosinone",
         "away_team": "Parma",
         "kickoff_utc": "2026-11-28T14:00:00+00:00",
-        "provider_status": "TIMED",
+        "provider_status": "FINISHED",
         "timing_eligible": true,
-        "forecast_id": "9e94dbb722321e923a1b307d",
-        "status": "awaiting_result",
+        "forecast_id": "49e3de5adaf1899eba3a1625",
+        "status": "scored",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.052772+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:42.584636+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "H",
         "selected_double_chance": "12",
@@ -14946,7 +14499,15 @@
           "home_or_draw": 0.7694894244454867,
           "home_or_away": 0.7709710990743937,
           "draw_or_away": 0.45953947648011984
-        }
+        },
+        "actual_result": "H",
+        "home_goals": 3,
+        "away_goals": 0,
+        "result_verified_at_utc": "2026-11-28T18:58:45.606793+00:00",
+        "log_loss": 0.615333681536197,
+        "brier_score": 0.31676589334528676,
+        "outcome_correct": 1,
+        "double_chance_correct": 1
       },
       {
         "fixture_id": "football-data.org:565866",
@@ -14955,24 +14516,32 @@
         "home_team": "FC Koln",
         "away_team": "Elversberg",
         "kickoff_utc": "2026-11-28T14:30:00+00:00",
-        "provider_status": "TIMED",
+        "provider_status": "FINISHED",
         "timing_eligible": true,
-        "forecast_id": "e8a448f413d372f70bd2b326",
-        "status": "awaiting_result",
+        "forecast_id": "6470bb8c66ff62686f49d497",
+        "status": "scored",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.072812+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:42.608272+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "H",
         "selected_double_chance": "12",
         "probabilities": {
           "home": 0.44664930767791033,
-          "draw": 0.24096462945553895,
+          "draw": 0.240964629455539,
           "away": 0.31238606286655063,
           "home_or_draw": 0.6876139371334493,
           "home_or_away": 0.759035370544461,
-          "draw_or_away": 0.5533506923220896
-        }
+          "draw_or_away": 0.5533506923220897
+        },
+        "actual_result": "H",
+        "home_goals": 5,
+        "away_goals": 0,
+        "result_verified_at_utc": "2026-11-28T18:57:07.678406+00:00",
+        "log_loss": 0.8059815388681549,
+        "brier_score": 0.4618459936152457,
+        "outcome_correct": 1,
+        "double_chance_correct": 1
       },
       {
         "fixture_id": "football-data.org:565867",
@@ -14981,13 +14550,13 @@
         "home_team": "Mainz",
         "away_team": "Union Berlin",
         "kickoff_utc": "2026-11-28T14:30:00+00:00",
-        "provider_status": "TIMED",
+        "provider_status": "FINISHED",
         "timing_eligible": true,
-        "forecast_id": "e155887d2c7fb731ae41eb13",
-        "status": "awaiting_result",
+        "forecast_id": "c408e3ddda38e4c98c7b9d18",
+        "status": "scored",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.092806+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:42.632675+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "H",
         "selected_double_chance": "1X",
@@ -14998,7 +14567,15 @@
           "home_or_draw": 0.7922702133457131,
           "home_or_away": 0.7814470088883058,
           "draw_or_away": 0.42628277776598134
-        }
+        },
+        "actual_result": "H",
+        "home_goals": 2,
+        "away_goals": 1,
+        "result_verified_at_utc": "2026-11-28T18:57:07.678406+00:00",
+        "log_loss": 0.5556186482431947,
+        "brier_score": 0.2726340808071849,
+        "outcome_correct": 1,
+        "double_chance_correct": 1
       },
       {
         "fixture_id": "football-data.org:565868",
@@ -15007,13 +14584,13 @@
         "home_team": "Paderborn",
         "away_team": "Schalke 04",
         "kickoff_utc": "2026-11-28T14:30:00+00:00",
-        "provider_status": "TIMED",
+        "provider_status": "FINISHED",
         "timing_eligible": true,
-        "forecast_id": "8f3ca888869355ad24f53783",
-        "status": "awaiting_result",
+        "forecast_id": "7b9f8b956817e34c209dad13",
+        "status": "scored",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.112569+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:42.656996+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "H",
         "selected_double_chance": "12",
@@ -15024,7 +14601,15 @@
           "home_or_draw": 0.6854824869587709,
           "home_or_away": 0.7454046803860976,
           "draw_or_away": 0.5691128326551314
-        }
+        },
+        "actual_result": "H",
+        "home_goals": 8,
+        "away_goals": 1,
+        "result_verified_at_utc": "2026-11-28T18:57:07.678406+00:00",
+        "log_loss": 0.8419090158554019,
+        "brier_score": 0.48762945907169225,
+        "outcome_correct": 1,
+        "double_chance_correct": 1
       },
       {
         "fixture_id": "football-data.org:565874",
@@ -15033,13 +14618,13 @@
         "home_team": "Hamburg",
         "away_team": "Bayern Munich",
         "kickoff_utc": "2026-11-28T14:30:00+00:00",
-        "provider_status": "TIMED",
+        "provider_status": "FINISHED",
         "timing_eligible": true,
-        "forecast_id": "d769f1d4a5d0e844fe3a2d79",
-        "status": "awaiting_result",
+        "forecast_id": "0d091488294fb78cc5a52c3a",
+        "status": "scored",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.132346+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:42.681304+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "A",
         "selected_double_chance": "X2",
@@ -15050,7 +14635,15 @@
           "home_or_draw": 0.16614502923950025,
           "home_or_away": 0.8938311596683717,
           "draw_or_away": 0.9400238110921281
-        }
+        },
+        "actual_result": "D",
+        "home_goals": 0,
+        "away_goals": 0,
+        "result_verified_at_utc": "2026-11-28T18:57:07.678406+00:00",
+        "log_loss": 2.2427246187663483,
+        "brier_score": 1.4978453974920127,
+        "outcome_correct": 0,
+        "double_chance_correct": 1
       },
       {
         "fixture_id": "football-data.org:560652",
@@ -15059,24 +14652,32 @@
         "home_team": "Leeds",
         "away_team": "Coventry",
         "kickoff_utc": "2026-11-28T15:00:00+00:00",
-        "provider_status": "TIMED",
+        "provider_status": "FINISHED",
         "timing_eligible": true,
-        "forecast_id": "29ef1a60ba5ef83631d7db44",
-        "status": "awaiting_result",
+        "forecast_id": "ecfa23d6bb9101c31541062a",
+        "status": "scored",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.152095+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:42.705244+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "H",
         "selected_double_chance": "1X",
         "probabilities": {
           "home": 0.5303759158681095,
-          "draw": 0.23989108605008094,
+          "draw": 0.23989108605008097,
           "away": 0.22973299808180958,
-          "home_or_draw": 0.7702670019181904,
+          "home_or_draw": 0.7702670019181905,
           "home_or_away": 0.7601089139499191,
-          "draw_or_away": 0.4696240841318905
-        }
+          "draw_or_away": 0.46962408413189055
+        },
+        "actual_result": "H",
+        "home_goals": 3,
+        "away_goals": 0,
+        "result_verified_at_utc": "2026-11-28T18:58:59.633557+00:00",
+        "log_loss": 0.6341692486299169,
+        "brier_score": 0.33087176397066104,
+        "outcome_correct": 1,
+        "double_chance_correct": 1
       },
       {
         "fixture_id": "football-data.org:560655",
@@ -15085,13 +14686,13 @@
         "home_team": "Man United",
         "away_team": "Brentford",
         "kickoff_utc": "2026-11-28T15:00:00+00:00",
-        "provider_status": "TIMED",
+        "provider_status": "FINISHED",
         "timing_eligible": true,
-        "forecast_id": "b6b6cd1423bcc9581054dcfa",
-        "status": "awaiting_result",
+        "forecast_id": "18826ba4ede3d572c0a18ced",
+        "status": "scored",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.172081+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:42.729120+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "A",
         "selected_double_chance": "12",
@@ -15102,7 +14703,134 @@
           "home_or_draw": 0.6244216680230523,
           "home_or_away": 0.7501945035996935,
           "draw_or_away": 0.625383828377254
-        }
+        },
+        "actual_result": "A",
+        "home_goals": 0,
+        "away_goals": 4,
+        "result_verified_at_utc": "2026-11-28T18:58:59.633557+00:00",
+        "log_loss": 0.9792882224043675,
+        "brier_score": 0.5926424815697771,
+        "outcome_correct": 1,
+        "double_chance_correct": 1
+      },
+      {
+        "fixture_id": "football-data.org:561965",
+        "country": "England",
+        "competition_code": "E1",
+        "home_team": "Wrexham",
+        "away_team": "Portsmouth",
+        "kickoff_utc": "2026-11-28T15:00:00+00:00",
+        "provider_status": "FINISHED",
+        "timing_eligible": false,
+        "forecast_id": null,
+        "status": "unscored_timing",
+        "reason": "no_eligible_two_hour_publication",
+        "actual_result": "H",
+        "home_goals": 1,
+        "away_goals": 0,
+        "result_verified_at_utc": "2026-11-28T18:58:17.769440+00:00"
+      },
+      {
+        "fixture_id": "football-data.org:561966",
+        "country": "England",
+        "competition_code": "E1",
+        "home_team": "QPR",
+        "away_team": "Sheffield United",
+        "kickoff_utc": "2026-11-28T15:00:00+00:00",
+        "provider_status": "FINISHED",
+        "timing_eligible": false,
+        "forecast_id": null,
+        "status": "unscored_timing",
+        "reason": "no_eligible_two_hour_publication",
+        "actual_result": "D",
+        "home_goals": 1,
+        "away_goals": 1,
+        "result_verified_at_utc": "2026-11-28T18:58:17.769440+00:00"
+      },
+      {
+        "fixture_id": "football-data.org:561967",
+        "country": "England",
+        "competition_code": "E1",
+        "home_team": "Millwall",
+        "away_team": "Burnley",
+        "kickoff_utc": "2026-11-28T15:00:00+00:00",
+        "provider_status": "FINISHED",
+        "timing_eligible": false,
+        "forecast_id": null,
+        "status": "unscored_timing",
+        "reason": "no_eligible_two_hour_publication",
+        "actual_result": "A",
+        "home_goals": 0,
+        "away_goals": 1,
+        "result_verified_at_utc": "2026-11-28T18:58:17.769440+00:00"
+      },
+      {
+        "fixture_id": "football-data.org:561970",
+        "country": "England",
+        "competition_code": "E1",
+        "home_team": "Birmingham",
+        "away_team": "Bolton",
+        "kickoff_utc": "2026-11-28T15:00:00+00:00",
+        "provider_status": "FINISHED",
+        "timing_eligible": false,
+        "forecast_id": null,
+        "status": "unscored_timing",
+        "reason": "no_eligible_two_hour_publication",
+        "actual_result": "A",
+        "home_goals": 2,
+        "away_goals": 4,
+        "result_verified_at_utc": "2026-11-28T18:58:17.769440+00:00"
+      },
+      {
+        "fixture_id": "football-data.org:561971",
+        "country": "England",
+        "competition_code": "E1",
+        "home_team": "Derby",
+        "away_team": "Watford",
+        "kickoff_utc": "2026-11-28T15:00:00+00:00",
+        "provider_status": "FINISHED",
+        "timing_eligible": false,
+        "forecast_id": null,
+        "status": "unscored_timing",
+        "reason": "no_eligible_two_hour_publication",
+        "actual_result": "D",
+        "home_goals": 0,
+        "away_goals": 0,
+        "result_verified_at_utc": "2026-11-28T18:58:17.769440+00:00"
+      },
+      {
+        "fixture_id": "football-data.org:561974",
+        "country": "England",
+        "competition_code": "E1",
+        "home_team": "West Ham",
+        "away_team": "Stoke",
+        "kickoff_utc": "2026-11-28T15:00:00+00:00",
+        "provider_status": "FINISHED",
+        "timing_eligible": false,
+        "forecast_id": null,
+        "status": "unscored_timing",
+        "reason": "no_eligible_two_hour_publication",
+        "actual_result": "H",
+        "home_goals": 1,
+        "away_goals": 0,
+        "result_verified_at_utc": "2026-11-28T18:58:17.769440+00:00"
+      },
+      {
+        "fixture_id": "football-data.org:561975",
+        "country": "England",
+        "competition_code": "E1",
+        "home_team": "West Brom",
+        "away_team": "Bristol City",
+        "kickoff_utc": "2026-11-28T15:00:00+00:00",
+        "provider_status": "FINISHED",
+        "timing_eligible": false,
+        "forecast_id": null,
+        "status": "unscored_timing",
+        "reason": "no_eligible_two_hour_publication",
+        "actual_result": "H",
+        "home_goals": 1,
+        "away_goals": 0,
+        "result_verified_at_utc": "2026-11-28T18:58:17.769440+00:00"
       },
       {
         "fixture_id": "football-data.org:564767",
@@ -15111,13 +14839,13 @@
         "home_team": "Malaga",
         "away_team": "Ath Bilbao",
         "kickoff_utc": "2026-11-28T15:15:00+00:00",
-        "provider_status": "TIMED",
+        "provider_status": "FINISHED",
         "timing_eligible": true,
-        "forecast_id": "b9fa2f58f4cd1de4ea28a16c",
-        "status": "awaiting_result",
+        "forecast_id": "81d8134910c127eaefbb3df8",
+        "status": "scored",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.192064+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:42.752624+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "A",
         "selected_double_chance": "12",
@@ -15128,7 +14856,15 @@
           "home_or_draw": 0.5749712406531692,
           "home_or_away": 0.7296646994781049,
           "draw_or_away": 0.6953640598687261
-        }
+        },
+        "actual_result": "A",
+        "home_goals": 3,
+        "away_goals": 4,
+        "result_verified_at_utc": "2026-11-28T18:57:49.622245+00:00",
+        "log_loss": 0.8555984432958006,
+        "brier_score": 0.4964761583061731,
+        "outcome_correct": 1,
+        "double_chance_correct": 1
       },
       {
         "fixture_id": "football-data.org:558825",
@@ -15137,13 +14873,13 @@
         "home_team": "Excelsior",
         "away_team": "Telstar",
         "kickoff_utc": "2026-11-28T15:30:00+00:00",
-        "provider_status": "TIMED",
+        "provider_status": "FINISHED",
         "timing_eligible": true,
-        "forecast_id": "13221e561ecd85907533c243",
-        "status": "awaiting_result",
+        "forecast_id": "d463c17827df9deacf119208",
+        "status": "scored",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.212320+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:42.776367+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "H",
         "selected_double_chance": "12",
@@ -15154,7 +14890,15 @@
           "home_or_draw": 0.6273408040372455,
           "home_or_away": 0.7571019555425178,
           "draw_or_away": 0.6155572404202367
-        }
+        },
+        "actual_result": "H",
+        "home_goals": 1,
+        "away_goals": 0,
+        "result_verified_at_utc": "2026-11-28T18:57:21.336202+00:00",
+        "log_loss": 0.9559603708721817,
+        "brier_score": 0.5767850525706529,
+        "outcome_correct": 1,
+        "double_chance_correct": 1
       },
       {
         "fixture_id": "football-data.org:567357",
@@ -15163,13 +14907,13 @@
         "home_team": "Moreirense",
         "away_team": "Santa Clara",
         "kickoff_utc": "2026-11-28T15:30:00+00:00",
-        "provider_status": "TIMED",
+        "provider_status": "FINISHED",
         "timing_eligible": true,
-        "forecast_id": "1c67c6ea6d4109cabb3451c8",
-        "status": "awaiting_result",
+        "forecast_id": "f93167c1e4631256a9114459",
+        "status": "scored",
         "reason": null,
-        "generated_at_utc": "2026-11-22T18:33:23.879931+00:00",
-        "first_verified_public_at_utc": "2026-11-22T18:34:24.198677+00:00",
+        "generated_at_utc": "2026-11-28T11:44:42.800037+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "A",
         "selected_double_chance": "12",
@@ -15180,7 +14924,15 @@
           "home_or_draw": 0.6177779675430337,
           "home_or_away": 0.7153133736602767,
           "draw_or_away": 0.6669086587966897
-        }
+        },
+        "actual_result": "A",
+        "home_goals": 0,
+        "away_goals": 2,
+        "result_verified_at_utc": "2026-11-28T18:58:31.329893+00:00",
+        "log_loss": 0.9617536024299028,
+        "brier_score": 0.573645933982915,
+        "outcome_correct": 1,
+        "double_chance_correct": 1
       },
       {
         "fixture_id": "football-data.org:567362",
@@ -15189,24 +14941,32 @@
         "home_team": "Arouca",
         "away_team": "Rio Ave",
         "kickoff_utc": "2026-11-28T15:30:00+00:00",
-        "provider_status": "TIMED",
+        "provider_status": "FINISHED",
         "timing_eligible": true,
-        "forecast_id": "415748aa42e7c9008b0d2213",
-        "status": "awaiting_result",
+        "forecast_id": "67796b8a7c255c7c71105dae",
+        "status": "scored",
         "reason": null,
-        "generated_at_utc": "2026-11-22T18:33:23.902929+00:00",
-        "first_verified_public_at_utc": "2026-11-22T18:34:24.198677+00:00",
+        "generated_at_utc": "2026-11-28T11:44:42.824175+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "H",
         "selected_double_chance": "1X",
         "probabilities": {
           "home": 0.5400097683872187,
           "draw": 0.2507538412447091,
-          "away": 0.2092363903680722,
+          "away": 0.20923639036807223,
           "home_or_draw": 0.7907636096319278,
-          "home_or_away": 0.7492461587552909,
-          "draw_or_away": 0.4599902316127813
-        }
+          "home_or_away": 0.749246158755291,
+          "draw_or_away": 0.45999023161278135
+        },
+        "actual_result": "D",
+        "home_goals": 0,
+        "away_goals": 0,
+        "result_verified_at_utc": "2026-11-28T18:58:31.329893+00:00",
+        "log_loss": 1.383283533235656,
+        "brier_score": 0.8967602234174364,
+        "outcome_correct": 0,
+        "double_chance_correct": 1
       },
       {
         "fixture_id": "football-data.org:559612",
@@ -15215,13 +14975,13 @@
         "home_team": "Angers",
         "away_team": "Lens",
         "kickoff_utc": "2026-11-28T16:15:00+00:00",
-        "provider_status": "TIMED",
+        "provider_status": "FINISHED",
         "timing_eligible": true,
-        "forecast_id": "3f8a92c4d8caee995498b26b",
-        "status": "awaiting_result",
+        "forecast_id": "ee71e5e998304a0a14f9fb41",
+        "status": "scored",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.232133+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:42.848358+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "A",
         "selected_double_chance": "X2",
@@ -15232,7 +14992,15 @@
           "home_or_draw": 0.4228462344298597,
           "home_or_away": 0.7690868694972368,
           "draw_or_away": 0.8080668960729036
-        }
+        },
+        "actual_result": "A",
+        "home_goals": 2,
+        "away_goals": 5,
+        "result_verified_at_utc": "2026-11-28T18:58:03.952952+00:00",
+        "log_loss": 0.5496465565205291,
+        "brier_score": 0.26895812819318754,
+        "outcome_correct": 1,
+        "double_chance_correct": 1
       },
       {
         "fixture_id": "football-data.org:558514",
@@ -15241,13 +15009,13 @@
         "home_team": "Torino",
         "away_team": "Lazio",
         "kickoff_utc": "2026-11-28T17:00:00+00:00",
-        "provider_status": "TIMED",
+        "provider_status": "IN_PLAY",
         "timing_eligible": true,
-        "forecast_id": "ab15dc63eb09ebb1103de9ca",
+        "forecast_id": "2ad717ecc2a61a986bf33a71",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.251887+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:42.872257+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "A",
         "selected_double_chance": "12",
@@ -15267,13 +15035,13 @@
         "home_team": "Ipswich",
         "away_team": "Aston Villa",
         "kickoff_utc": "2026-11-28T17:30:00+00:00",
-        "provider_status": "TIMED",
+        "provider_status": "IN_PLAY",
         "timing_eligible": true,
-        "forecast_id": "44a2f28600e22b8af0fbb67e",
+        "forecast_id": "96ac2ed4ef2743400b5bf933",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.271745+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:42.895807+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "A",
         "selected_double_chance": "12",
@@ -15293,13 +15061,13 @@
         "home_team": "Elche",
         "away_team": "Ath Madrid",
         "kickoff_utc": "2026-11-28T17:30:00+00:00",
-        "provider_status": "TIMED",
+        "provider_status": "IN_PLAY",
         "timing_eligible": true,
-        "forecast_id": "a7313a8851389bf008ed2f2c",
+        "forecast_id": "63b9e37ac3023e1c6de28039",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.291617+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:42.919411+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "A",
         "selected_double_chance": "X2",
@@ -15319,23 +15087,23 @@
         "home_team": "Stuttgart",
         "away_team": "Ein Frankfurt",
         "kickoff_utc": "2026-11-28T17:30:00+00:00",
-        "provider_status": "TIMED",
+        "provider_status": "IN_PLAY",
         "timing_eligible": true,
-        "forecast_id": "949c67f4eec803a8ccd2cceb",
+        "forecast_id": "96d70cc2ae4111def9a8f0e8",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.312322+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:42.947897+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "H",
         "selected_double_chance": "12",
         "probabilities": {
-          "home": 0.5283618068442019,
-          "draw": 0.221165014780936,
+          "home": 0.5283618068442018,
+          "draw": 0.22116501478093598,
           "away": 0.2504731783748622,
-          "home_or_draw": 0.7495268216251378,
-          "home_or_away": 0.7788349852190641,
-          "draw_or_away": 0.47163819315579825
+          "home_or_draw": 0.7495268216251377,
+          "home_or_away": 0.7788349852190639,
+          "draw_or_away": 0.4716381931557982
         }
       },
       {
@@ -15345,13 +15113,13 @@
         "home_team": "PSV Eindhoven",
         "away_team": "Go Ahead Eagles",
         "kickoff_utc": "2026-11-28T17:45:00+00:00",
-        "provider_status": "TIMED",
+        "provider_status": "IN_PLAY",
         "timing_eligible": true,
-        "forecast_id": "f54892ce78b096989d925e86",
+        "forecast_id": "9cb0cb3d83a279a6e9fa7f51",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.332811+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:42.972312+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "H",
         "selected_double_chance": "1X",
@@ -15371,13 +15139,13 @@
         "home_team": "Academico Viseu",
         "away_team": "Alverca",
         "kickoff_utc": "2026-11-28T18:00:00+00:00",
-        "provider_status": "TIMED",
+        "provider_status": "IN_PLAY",
         "timing_eligible": true,
-        "forecast_id": "3262255c28bf5ea0a15fb597",
+        "forecast_id": "dca3fd9069e96c29dc9a9199",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-22T18:33:24.064838+00:00",
-        "first_verified_public_at_utc": "2026-11-22T18:34:24.198677+00:00",
+        "generated_at_utc": "2026-11-28T11:44:42.996025+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "H",
         "selected_double_chance": "12",
@@ -15399,11 +15167,11 @@
         "kickoff_utc": "2026-11-28T19:45:00+00:00",
         "provider_status": "TIMED",
         "timing_eligible": true,
-        "forecast_id": "1136f03601f2830f3f319fe5",
+        "forecast_id": "a5a854ebcb74d4ee957c900f",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.352923+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:43.019688+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "H",
         "selected_double_chance": "1X",
@@ -15425,20 +15193,20 @@
         "kickoff_utc": "2026-11-28T19:45:00+00:00",
         "provider_status": "TIMED",
         "timing_eligible": true,
-        "forecast_id": "2a2c7a6993ee34ebe0384636",
+        "forecast_id": "6f30fcc8df6d71b9026b713a",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.372865+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:43.043656+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "A",
         "selected_double_chance": "12",
         "probabilities": {
-          "home": 0.28192830851320494,
+          "home": 0.2819283085132049,
           "draw": 0.24654173460254084,
           "away": 0.4715299568842543,
           "home_or_draw": 0.5284700431157457,
-          "home_or_away": 0.7534582653974593,
+          "home_or_away": 0.7534582653974592,
           "draw_or_away": 0.7180716914867952
         }
       },
@@ -15451,11 +15219,11 @@
         "kickoff_utc": "2026-11-28T19:45:00+00:00",
         "provider_status": "TIMED",
         "timing_eligible": true,
-        "forecast_id": "ef56d0b82899c27f79e4d298",
+        "forecast_id": "10182241733899b754683f7e",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.394444+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:43.067738+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "H",
         "selected_double_chance": "1X",
@@ -15477,11 +15245,11 @@
         "kickoff_utc": "2026-11-28T19:45:00+00:00",
         "provider_status": "TIMED",
         "timing_eligible": true,
-        "forecast_id": "1836dc5b467db583181c93e6",
+        "forecast_id": "08e16f33e06631224f654777",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.414456+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:43.091556+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "A",
         "selected_double_chance": "X2",
@@ -15503,11 +15271,11 @@
         "kickoff_utc": "2026-11-28T19:45:00+00:00",
         "provider_status": "TIMED",
         "timing_eligible": true,
-        "forecast_id": "d714983ccc8f8d259fd52669",
+        "forecast_id": "8d2848d43552db61c5dd3e45",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.434281+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:43.115277+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "H",
         "selected_double_chance": "1X",
@@ -15529,19 +15297,19 @@
         "kickoff_utc": "2026-11-28T20:00:00+00:00",
         "provider_status": "TIMED",
         "timing_eligible": true,
-        "forecast_id": "dda719ac71ecc5b6cc4dbac5",
+        "forecast_id": "760bbe4f7f349b080341b011",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.453980+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:43.139116+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "H",
         "selected_double_chance": "12",
         "probabilities": {
           "home": 0.4125573757369483,
-          "draw": 0.23451741252140432,
+          "draw": 0.23451741252140426,
           "away": 0.3529252117416474,
-          "home_or_draw": 0.6470747882583526,
+          "home_or_draw": 0.6470747882583525,
           "home_or_away": 0.7654825874785958,
           "draw_or_away": 0.5874426242630517
         }
@@ -15555,11 +15323,11 @@
         "kickoff_utc": "2026-11-28T20:00:00+00:00",
         "provider_status": "TIMED",
         "timing_eligible": true,
-        "forecast_id": "4f2dab7bcd3fde9b9ba2da86",
+        "forecast_id": "a74c714ac010d8f181c5b024",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.473728+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:43.162741+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "H",
         "selected_double_chance": "1X",
@@ -15581,21 +15349,21 @@
         "kickoff_utc": "2026-11-28T20:30:00+00:00",
         "provider_status": "TIMED",
         "timing_eligible": true,
-        "forecast_id": "fe4abb83e778ad5dab6391b5",
+        "forecast_id": "80a83619d3aac5083da55d4a",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-22T18:33:24.250607+00:00",
-        "first_verified_public_at_utc": "2026-11-22T18:34:24.198677+00:00",
+        "generated_at_utc": "2026-11-28T11:44:43.186452+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "H",
         "selected_double_chance": "1X",
         "probabilities": {
           "home": 0.5620216407123669,
           "draw": 0.23840376268675265,
-          "away": 0.19957459660088048,
+          "away": 0.1995745966008805,
           "home_or_draw": 0.8004254033991196,
           "home_or_away": 0.7615962373132474,
-          "draw_or_away": 0.4379783592876331
+          "draw_or_away": 0.4379783592876332
         }
       },
       {
@@ -15607,21 +15375,21 @@
         "kickoff_utc": "2026-11-29T00:00:00+00:00",
         "provider_status": "TIMED",
         "timing_eligible": true,
-        "forecast_id": "425b8e0bbdd759cd2a595e96",
+        "forecast_id": "a3c64e9406fb4eebc106740d",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.493420+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:43.210779+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "H",
         "selected_double_chance": "12",
         "probabilities": {
-          "home": 0.4113065730014939,
-          "draw": 0.2738987109237568,
-          "away": 0.31479471607474935,
-          "home_or_draw": 0.6852052839252507,
-          "home_or_away": 0.7261012890762433,
-          "draw_or_away": 0.5886934269985061
+          "home": 0.41130482695335924,
+          "draw": 0.27390013130334767,
+          "away": 0.31479504174329315,
+          "home_or_draw": 0.6852049582567069,
+          "home_or_away": 0.7260998686966524,
+          "draw_or_away": 0.5886951730466408
         }
       },
       {
@@ -15633,21 +15401,21 @@
         "kickoff_utc": "2026-11-29T11:15:00+00:00",
         "provider_status": "TIMED",
         "timing_eligible": true,
-        "forecast_id": "cbefb6edaecdff56308faff2",
+        "forecast_id": "09c38456f72301b3c6453de5",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.513381+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:43.234453+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "A",
         "selected_double_chance": "12",
         "probabilities": {
-          "home": 0.280227489365753,
-          "draw": 0.2199737051364489,
-          "away": 0.4997988054977981,
-          "home_or_draw": 0.5002011945022019,
-          "home_or_away": 0.780026294863551,
-          "draw_or_away": 0.719772510634247
+          "home": 0.2802286406768282,
+          "draw": 0.21997433268364755,
+          "away": 0.49979702663952436,
+          "home_or_draw": 0.5002029733604757,
+          "home_or_away": 0.7800256673163526,
+          "draw_or_away": 0.7197713593231719
         }
       },
       {
@@ -15659,21 +15427,21 @@
         "kickoff_utc": "2026-11-29T11:30:00+00:00",
         "provider_status": "TIMED",
         "timing_eligible": true,
-        "forecast_id": "8011ae2fe3fbb9b93d4fed86",
+        "forecast_id": "a48ce7b791f940eafab850c3",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.533264+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:43.258173+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "A",
         "selected_double_chance": "12",
         "probabilities": {
-          "home": 0.34060677136311907,
-          "draw": 0.2601124136461005,
-          "away": 0.39928081499078055,
-          "home_or_draw": 0.6007191850092195,
-          "home_or_away": 0.7398875863538996,
-          "draw_or_away": 0.6593932286368811
+          "home": 0.34060551557115637,
+          "draw": 0.26011433890834607,
+          "away": 0.39928014552049756,
+          "home_or_draw": 0.6007198544795025,
+          "home_or_away": 0.739885661091654,
+          "draw_or_away": 0.6593944844288436
         }
       },
       {
@@ -15685,21 +15453,21 @@
         "kickoff_utc": "2026-11-29T12:00:00+00:00",
         "provider_status": "TIMED",
         "timing_eligible": true,
-        "forecast_id": "818d33f5e2d48e4d020e950f",
+        "forecast_id": "d703f0867e9f90b8f9ad341f",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.553095+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:43.281845+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "A",
         "selected_double_chance": "12",
         "probabilities": {
-          "home": 0.27740314843146446,
-          "draw": 0.2427120994945394,
-          "away": 0.47988475207399617,
-          "home_or_draw": 0.5201152479260038,
-          "home_or_away": 0.7572879005054607,
-          "draw_or_away": 0.7225968515685356
+          "home": 0.2774036439698852,
+          "draw": 0.24271067169502572,
+          "away": 0.47988568433508905,
+          "home_or_draw": 0.520114315664911,
+          "home_or_away": 0.7572893283049742,
+          "draw_or_away": 0.7225963560301147
         }
       },
       {
@@ -15711,21 +15479,21 @@
         "kickoff_utc": "2026-11-29T13:00:00+00:00",
         "provider_status": "TIMED",
         "timing_eligible": true,
-        "forecast_id": "c278fb4f20cef3dbdb284fee",
+        "forecast_id": "c0a06f340346466e4c8421aa",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.572855+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:43.305424+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "H",
         "selected_double_chance": "1X",
         "probabilities": {
-          "home": 0.4918379446486263,
-          "draw": 0.25709696988518366,
-          "away": 0.25106508546619,
-          "home_or_draw": 0.74893491453381,
-          "home_or_away": 0.7429030301148163,
-          "draw_or_away": 0.5081620553513737
+          "home": 0.49183813391906267,
+          "draw": 0.25709616354225756,
+          "away": 0.2510657025386797,
+          "home_or_draw": 0.7489342974613202,
+          "home_or_away": 0.7429038364577424,
+          "draw_or_away": 0.5081618660809373
         }
       },
       {
@@ -15737,21 +15505,21 @@
         "kickoff_utc": "2026-11-29T13:30:00+00:00",
         "provider_status": "TIMED",
         "timing_eligible": true,
-        "forecast_id": "3ff801cfe22834a2e83829a1",
+        "forecast_id": "0d634b034109af0228afec80",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.592874+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:43.329234+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "A",
         "selected_double_chance": "12",
         "probabilities": {
-          "home": 0.3107133609054053,
-          "draw": 0.23480065780586767,
-          "away": 0.4544859812887271,
-          "home_or_draw": 0.545514018711273,
-          "home_or_away": 0.7651993421941323,
-          "draw_or_away": 0.6892866390945948
+          "home": 0.3107144583374439,
+          "draw": 0.23480122639448914,
+          "away": 0.45448431526806704,
+          "home_or_draw": 0.545515684731933,
+          "home_or_away": 0.7651987736055109,
+          "draw_or_away": 0.6892855416625562
         }
       },
       {
@@ -15763,21 +15531,21 @@
         "kickoff_utc": "2026-11-29T13:30:00+00:00",
         "provider_status": "TIMED",
         "timing_eligible": true,
-        "forecast_id": "20b72bebfd99893690eac50e",
+        "forecast_id": "553ebe6a8acf399ee63b227a",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.612512+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:43.353367+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "H",
         "selected_double_chance": "12",
         "probabilities": {
-          "home": 0.4617034200871367,
-          "draw": 0.2300834484388305,
-          "away": 0.3082131314740328,
-          "home_or_draw": 0.6917868685259672,
-          "home_or_away": 0.7699165515611694,
-          "draw_or_away": 0.5382965799128633
+          "home": 0.4617044493418383,
+          "draw": 0.23008369976023677,
+          "away": 0.30821185089792486,
+          "home_or_draw": 0.6917881491020751,
+          "home_or_away": 0.7699163002397631,
+          "draw_or_away": 0.5382955506581616
         }
       },
       {
@@ -15789,21 +15557,21 @@
         "kickoff_utc": "2026-11-29T14:00:00+00:00",
         "provider_status": "TIMED",
         "timing_eligible": true,
-        "forecast_id": "34ffb731319c086297e21073",
+        "forecast_id": "5e12c4520c726b3b7249ce6a",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.632106+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:43.377357+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "A",
         "selected_double_chance": "X2",
         "probabilities": {
-          "home": 0.1515147132987523,
-          "draw": 0.196702945285772,
-          "away": 0.6517823414154758,
-          "home_or_draw": 0.3482176585845243,
-          "home_or_away": 0.8032970547142281,
-          "draw_or_away": 0.8484852867012478
+          "home": 0.15151487038895564,
+          "draw": 0.19670483911675699,
+          "away": 0.6517802904942873,
+          "home_or_draw": 0.3482197095057126,
+          "home_or_away": 0.8032951608832429,
+          "draw_or_away": 0.8484851296110443
         }
       },
       {
@@ -15815,21 +15583,21 @@
         "kickoff_utc": "2026-11-29T14:00:00+00:00",
         "provider_status": "TIMED",
         "timing_eligible": true,
-        "forecast_id": "f8ab44e42172ae5216421c53",
+        "forecast_id": "b2a0a2677caf3ace65120a68",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.651642+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:43.401012+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "A",
         "selected_double_chance": "12",
         "probabilities": {
-          "home": 0.2635212463394065,
-          "draw": 0.2433617600693767,
-          "away": 0.49311699359121675,
-          "home_or_draw": 0.5068830064087833,
-          "home_or_away": 0.7566382399306233,
-          "draw_or_away": 0.7364787536605935
+          "home": 0.26352169907985523,
+          "draw": 0.243363201657201,
+          "away": 0.4931150992629438,
+          "home_or_draw": 0.5068849007370562,
+          "home_or_away": 0.7566367983427991,
+          "draw_or_away": 0.7364783009201448
         }
       },
       {
@@ -15841,21 +15609,21 @@
         "kickoff_utc": "2026-11-29T14:05:00+00:00",
         "provider_status": "TIMED",
         "timing_eligible": true,
-        "forecast_id": "633c20f349e3c378b84d85ac",
+        "forecast_id": "5c48db3ede892f67d9096af7",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.671194+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:43.424606+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "A",
         "selected_double_chance": "12",
         "probabilities": {
-          "home": 0.3295977901962437,
-          "draw": 0.2513978824653703,
-          "away": 0.41900432733838594,
-          "home_or_draw": 0.580995672661614,
-          "home_or_away": 0.7486021175346296,
-          "draw_or_away": 0.6704022098037563
+          "home": 0.3295986022920461,
+          "draw": 0.25139644024555635,
+          "away": 0.4190049574623977,
+          "home_or_draw": 0.5809950425376025,
+          "home_or_away": 0.7486035597544438,
+          "draw_or_away": 0.670401397707954
         }
       },
       {
@@ -15867,21 +15635,21 @@
         "kickoff_utc": "2026-11-29T14:05:00+00:00",
         "provider_status": "TIMED",
         "timing_eligible": true,
-        "forecast_id": "500659e7287ccecd2d5e62cc",
+        "forecast_id": "241581466418723e57ad9db0",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.690790+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:43.448247+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "H",
         "selected_double_chance": "1X",
         "probabilities": {
-          "home": 0.565883479421886,
-          "draw": 0.22847973742021613,
-          "away": 0.20563678315789796,
-          "home_or_draw": 0.7943632168421021,
-          "home_or_away": 0.7715202625797839,
-          "draw_or_away": 0.4341165205781141
+          "home": 0.5658855726403501,
+          "draw": 0.22847803277768877,
+          "away": 0.20563639458196115,
+          "home_or_draw": 0.7943636054180389,
+          "home_or_away": 0.7715219672223113,
+          "draw_or_away": 0.4341144273596499
         }
       },
       {
@@ -15893,21 +15661,21 @@
         "kickoff_utc": "2026-11-29T14:05:00+00:00",
         "provider_status": "TIMED",
         "timing_eligible": true,
-        "forecast_id": "53dad30320fedc7b9d27bd13",
+        "forecast_id": "391c35b09b438c6a290c20ff",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.710568+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:43.472032+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "A",
         "selected_double_chance": "12",
         "probabilities": {
-          "home": 0.3346808913098078,
-          "draw": 0.2668204798401704,
-          "away": 0.3984986288500217,
-          "home_or_draw": 0.6015013711499781,
-          "home_or_away": 0.7331795201598295,
-          "draw_or_away": 0.6653191086901921
+          "home": 0.33468181120117585,
+          "draw": 0.26681892450578343,
+          "away": 0.3984992642930408,
+          "home_or_draw": 0.6015007357069593,
+          "home_or_away": 0.7331810754942166,
+          "draw_or_away": 0.6653181887988242
         }
       },
       {
@@ -15919,21 +15687,21 @@
         "kickoff_utc": "2026-11-29T14:05:00+00:00",
         "provider_status": "TIMED",
         "timing_eligible": true,
-        "forecast_id": "7c9bef441bc1a309d8b645cf",
+        "forecast_id": "0bb00190117d4ba544ee0e4a",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.730500+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:43.495820+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "A",
         "selected_double_chance": "12",
         "probabilities": {
-          "home": 0.3600186000548465,
-          "draw": 0.2643015740251792,
-          "away": 0.37567982591997434,
-          "home_or_draw": 0.6243201740800257,
-          "home_or_away": 0.7356984259748208,
-          "draw_or_away": 0.6399813999451536
+          "home": 0.3600196534830321,
+          "draw": 0.2643000333244248,
+          "away": 0.37568031319254314,
+          "home_or_draw": 0.624319686807457,
+          "home_or_away": 0.7356999666755752,
+          "draw_or_away": 0.639980346516968
         }
       },
       {
@@ -15945,21 +15713,21 @@
         "kickoff_utc": "2026-11-29T14:30:00+00:00",
         "provider_status": "TIMED",
         "timing_eligible": true,
-        "forecast_id": "2066b9d6b5366c16b044f0a5",
+        "forecast_id": "0d105028e279bea7f57e58ec",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.750260+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:43.519917+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "A",
         "selected_double_chance": "12",
         "probabilities": {
-          "home": 0.3584643558389527,
-          "draw": 0.23551752495823494,
-          "away": 0.40601811920281244,
-          "home_or_draw": 0.5939818807971876,
-          "home_or_away": 0.7644824750417651,
-          "draw_or_away": 0.6415356441610474
+          "home": 0.35846476931150334,
+          "draw": 0.23551503314236671,
+          "away": 0.40602019754613,
+          "home_or_draw": 0.59397980245387,
+          "home_or_away": 0.7644849668576333,
+          "draw_or_away": 0.6415352306884967
         }
       },
       {
@@ -15971,21 +15739,21 @@
         "kickoff_utc": "2026-11-29T15:15:00+00:00",
         "provider_status": "TIMED",
         "timing_eligible": true,
-        "forecast_id": "f525f00cb2cc88c4c376d63b",
+        "forecast_id": "fac47968f3e30ebfc9597023",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.769995+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:43.543918+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "A",
         "selected_double_chance": "X2",
         "probabilities": {
-          "home": 0.06936207488550196,
-          "draw": 0.11743711897964798,
-          "away": 0.8132008061348501,
-          "home_or_draw": 0.18679919386514993,
-          "home_or_away": 0.8825628810203521,
-          "draw_or_away": 0.930637925114498
+          "home": 0.06936149932110026,
+          "draw": 0.11743599697527915,
+          "away": 0.8132025037036206,
+          "home_or_draw": 0.18679749629637943,
+          "home_or_away": 0.8825640030247208,
+          "draw_or_away": 0.9306385006788997
         }
       },
       {
@@ -15997,21 +15765,21 @@
         "kickoff_utc": "2026-11-29T15:45:00+00:00",
         "provider_status": "TIMED",
         "timing_eligible": true,
-        "forecast_id": "63bf34c43e83f788ef6da65a",
+        "forecast_id": "c999c94a904eb801cf71a0e5",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.789816+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:43.568136+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "A",
         "selected_double_chance": "12",
         "probabilities": {
-          "home": 0.2324256775871124,
-          "draw": 0.21935743691010082,
-          "away": 0.5482168855027868,
-          "home_or_draw": 0.4517831144972132,
-          "home_or_away": 0.7806425630898992,
-          "draw_or_away": 0.7675743224128876
+          "home": 0.23242673515757234,
+          "draw": 0.2193581917591375,
+          "away": 0.5482150730832902,
+          "home_or_draw": 0.45178492691670985,
+          "home_or_away": 0.7806418082408626,
+          "draw_or_away": 0.7675732648424277
         }
       },
       {
@@ -16023,21 +15791,21 @@
         "kickoff_utc": "2026-11-29T16:15:00+00:00",
         "provider_status": "TIMED",
         "timing_eligible": true,
-        "forecast_id": "7111c3dba1a616520187d1ff",
+        "forecast_id": "03d5b80105fb0883a01adb07",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.809698+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:43.591913+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "H",
         "selected_double_chance": "12",
         "probabilities": {
-          "home": 0.3955869554056028,
-          "draw": 0.24508853512888137,
-          "away": 0.3593245094655159,
-          "home_or_draw": 0.6406754905344841,
-          "home_or_away": 0.7549114648711187,
-          "draw_or_away": 0.6044130445943973
+          "home": 0.3955869612741945,
+          "draw": 0.24508972309244872,
+          "away": 0.35932331563335673,
+          "home_or_draw": 0.6406766843666433,
+          "home_or_away": 0.7549102769075513,
+          "draw_or_away": 0.6044130387258054
         }
       },
       {
@@ -16049,21 +15817,21 @@
         "kickoff_utc": "2026-11-29T16:30:00+00:00",
         "provider_status": "TIMED",
         "timing_eligible": true,
-        "forecast_id": "e1fc39b70e0de868d317e272",
+        "forecast_id": "2d34cf14ec9480a39e471a54",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.829524+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:43.615643+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "H",
         "selected_double_chance": "12",
         "probabilities": {
-          "home": 0.4673106142811773,
-          "draw": 0.2528951228939721,
-          "away": 0.27979426282485065,
-          "home_or_draw": 0.7202057371751494,
-          "home_or_away": 0.747104877106028,
-          "draw_or_away": 0.5326893857188227
+          "home": 0.4673122583794693,
+          "draw": 0.2528935152919039,
+          "away": 0.27979422632862677,
+          "home_or_draw": 0.7202057736713732,
+          "home_or_away": 0.7471064847080962,
+          "draw_or_away": 0.5326877416205307
         }
       },
       {
@@ -16075,21 +15843,21 @@
         "kickoff_utc": "2026-11-29T16:30:00+00:00",
         "provider_status": "TIMED",
         "timing_eligible": true,
-        "forecast_id": "a6bd17de5f4f440d22bbfec2",
+        "forecast_id": "5feeb8c1da6e08f89885ebf7",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.849292+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:43.639251+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "H",
         "selected_double_chance": "12",
         "probabilities": {
-          "home": 0.44490332726716525,
-          "draw": 0.2290322577127489,
-          "away": 0.32606441502008593,
-          "home_or_draw": 0.6739355849799141,
-          "home_or_away": 0.7709677422872512,
-          "draw_or_away": 0.5550966727328348
+          "home": 0.44490451517769886,
+          "draw": 0.2290298818501971,
+          "away": 0.326065602972104,
+          "home_or_draw": 0.6739343970278959,
+          "home_or_away": 0.7709701181498029,
+          "draw_or_away": 0.5550954848223011
         }
       },
       {
@@ -16101,21 +15869,21 @@
         "kickoff_utc": "2026-11-29T17:00:00+00:00",
         "provider_status": "TIMED",
         "timing_eligible": true,
-        "forecast_id": "ed2c0e0844c3ba956849d560",
+        "forecast_id": "a15cbf0d50377c8ace3f9958",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.869215+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:43.663187+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "H",
         "selected_double_chance": "1X",
         "probabilities": {
-          "home": 0.8236435532559252,
-          "draw": 0.11275865947677194,
-          "away": 0.06359778726730289,
-          "home_or_draw": 0.9364022127326972,
-          "home_or_away": 0.8872413405232281,
-          "draw_or_away": 0.17635644674407483
+          "home": 0.8236405493177983,
+          "draw": 0.11276077782346654,
+          "away": 0.06359867285873516,
+          "home_or_draw": 0.9364013271412648,
+          "home_or_away": 0.8872392221765335,
+          "draw_or_away": 0.1763594506822017
         }
       },
       {
@@ -16127,21 +15895,21 @@
         "kickoff_utc": "2026-11-29T17:30:00+00:00",
         "provider_status": "TIMED",
         "timing_eligible": true,
-        "forecast_id": "bca1eb3c4e1aa940f5894b32",
+        "forecast_id": "30c08bc4efe6707d17e76e14",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.888928+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:43.688011+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "A",
         "selected_double_chance": "12",
         "probabilities": {
-          "home": 0.3444473732961093,
-          "draw": 0.27092061435799486,
-          "away": 0.3846320123458958,
-          "home_or_draw": 0.6153679876541042,
-          "home_or_away": 0.729079385642005,
-          "draw_or_away": 0.6555526267038907
+          "home": 0.34444716158394706,
+          "draw": 0.2709196753775612,
+          "away": 0.38463316303849165,
+          "home_or_draw": 0.6153668369615082,
+          "home_or_away": 0.7290803246224387,
+          "draw_or_away": 0.6555528384160528
         }
       },
       {
@@ -16153,21 +15921,21 @@
         "kickoff_utc": "2026-11-29T18:00:00+00:00",
         "provider_status": "TIMED",
         "timing_eligible": true,
-        "forecast_id": "48b2d4c595341725c0c65e37",
+        "forecast_id": "5c37533b7cfa1463cc6128ce",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-22T18:33:24.775021+00:00",
-        "first_verified_public_at_utc": "2026-11-22T18:34:24.198677+00:00",
+        "generated_at_utc": "2026-11-28T11:44:43.712029+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "H",
         "selected_double_chance": "1X",
         "probabilities": {
-          "home": 0.5216566484331855,
-          "draw": 0.26225179890698397,
-          "away": 0.21609155265983046,
-          "home_or_draw": 0.7839084473401694,
-          "home_or_away": 0.737748201093016,
-          "draw_or_away": 0.4783433515668144
+          "home": 0.5216567380857989,
+          "draw": 0.26225140009020104,
+          "away": 0.2160918618240001,
+          "home_or_draw": 0.783908138176,
+          "home_or_away": 0.737748599909799,
+          "draw_or_away": 0.4783432619142011
         }
       },
       {
@@ -16179,21 +15947,21 @@
         "kickoff_utc": "2026-11-29T18:30:00+00:00",
         "provider_status": "TIMED",
         "timing_eligible": true,
-        "forecast_id": "f5b99c0c823487db9d2b910e",
+        "forecast_id": "39186088ecb213c1eb6dd34c",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.908832+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:43.736046+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "H",
         "selected_double_chance": "12",
         "probabilities": {
-          "home": 0.49590029291603,
-          "draw": 0.22634075657499003,
-          "away": 0.27775895050898003,
-          "home_or_draw": 0.7222410494910201,
-          "home_or_away": 0.77365924342501,
-          "draw_or_away": 0.5040997070839701
+          "home": 0.49590201859105665,
+          "draw": 0.22633831861543874,
+          "away": 0.2777596627935047,
+          "home_or_draw": 0.7222403372064954,
+          "home_or_away": 0.7736616813845614,
+          "draw_or_away": 0.5040979814089435
         }
       },
       {
@@ -16205,21 +15973,21 @@
         "kickoff_utc": "2026-11-29T19:00:00+00:00",
         "provider_status": "TIMED",
         "timing_eligible": true,
-        "forecast_id": "2bd9561f3a318af8d667c03f",
+        "forecast_id": "1ce4fe0cb9e62ffca8dd57b0",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.928762+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:43.759490+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "A",
         "selected_double_chance": "X2",
         "probabilities": {
-          "home": 0.15732285423644018,
-          "draw": 0.21599651662154826,
-          "away": 0.6266806291420116,
-          "home_or_draw": 0.37331937085798844,
-          "home_or_away": 0.7840034833784518,
-          "draw_or_away": 0.8426771457635599
+          "home": 0.15732254721728334,
+          "draw": 0.21599761773544313,
+          "away": 0.6266798350472735,
+          "home_or_draw": 0.37332016495272646,
+          "home_or_away": 0.7840023822645569,
+          "draw_or_away": 0.8426774527827167
         }
       },
       {
@@ -16231,21 +15999,21 @@
         "kickoff_utc": "2026-11-29T19:00:00+00:00",
         "provider_status": "TIMED",
         "timing_eligible": true,
-        "forecast_id": "ecaa7ac80244fc7fe957d79a",
+        "forecast_id": "8c4b45fcaf095d28ec7809d2",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.948358+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:43.782882+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "H",
         "selected_double_chance": "12",
         "probabilities": {
-          "home": 0.3951614990745072,
-          "draw": 0.27463982293190586,
-          "away": 0.3301986779935869,
-          "home_or_draw": 0.6698013220064131,
-          "home_or_away": 0.7253601770680941,
-          "draw_or_away": 0.6048385009254927
+          "home": 0.3951598377353558,
+          "draw": 0.27464121116086493,
+          "away": 0.33019895110377934,
+          "home_or_draw": 0.6698010488962207,
+          "home_or_away": 0.7253587888391351,
+          "draw_or_away": 0.6048401622646442
         }
       },
       {
@@ -16257,21 +16025,21 @@
         "kickoff_utc": "2026-11-29T19:00:00+00:00",
         "provider_status": "TIMED",
         "timing_eligible": true,
-        "forecast_id": "39d865ebf86c3578dbe7833f",
+        "forecast_id": "24d227ed8821febce57963e5",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.968012+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:43.806808+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "A",
         "selected_double_chance": "12",
         "probabilities": {
-          "home": 0.26287269280907066,
-          "draw": 0.22428112329718236,
-          "away": 0.5128461838937469,
-          "home_or_draw": 0.487153816106253,
-          "home_or_away": 0.7757188767028176,
-          "draw_or_away": 0.7371273071909292
+          "home": 0.26287378975230996,
+          "draw": 0.22428180187731386,
+          "away": 0.5128444083703761,
+          "home_or_draw": 0.48715559162962385,
+          "home_or_away": 0.7757181981226862,
+          "draw_or_away": 0.73712621024769
         }
       },
       {
@@ -16283,21 +16051,21 @@
         "kickoff_utc": "2026-11-29T19:45:00+00:00",
         "provider_status": "TIMED",
         "timing_eligible": true,
-        "forecast_id": "8e860f5ca2fbed51d0aff8d4",
+        "forecast_id": "8c8b0a88dcde9973f4f88ea6",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:32.987667+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:43.830635+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "H",
         "selected_double_chance": "12",
         "probabilities": {
-          "home": 0.3753750375000191,
-          "draw": 0.2770764806544,
-          "away": 0.3475484818455809,
-          "home_or_draw": 0.652451518154419,
-          "home_or_away": 0.7229235193456001,
-          "draw_or_away": 0.6246249624999809
+          "home": 0.3753734001402028,
+          "draw": 0.27707859910853905,
+          "away": 0.3475480007512582,
+          "home_or_draw": 0.6524519992487419,
+          "home_or_away": 0.7229214008914611,
+          "draw_or_away": 0.6246265998597973
         }
       },
       {
@@ -16309,21 +16077,21 @@
         "kickoff_utc": "2026-11-29T19:45:00+00:00",
         "provider_status": "TIMED",
         "timing_eligible": true,
-        "forecast_id": "38dd97ac68ce8f745228757e",
+        "forecast_id": "189bb415a24f7b3f7704bdf0",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:33.007637+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:43.854519+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "H",
         "selected_double_chance": "12",
         "probabilities": {
-          "home": 0.4762028265330186,
-          "draw": 0.24081103283393188,
-          "away": 0.28298614063304955,
-          "home_or_draw": 0.7170138593669505,
-          "home_or_away": 0.7591889671660681,
-          "draw_or_away": 0.5237971734669814
+          "home": 0.4762024592482619,
+          "draw": 0.24081218119614992,
+          "away": 0.28298535955558823,
+          "home_or_draw": 0.7170146404444118,
+          "home_or_away": 0.7591878188038501,
+          "draw_or_away": 0.5237975407517381
         }
       },
       {
@@ -16335,21 +16103,47 @@
         "kickoff_utc": "2026-11-29T20:00:00+00:00",
         "provider_status": "TIMED",
         "timing_eligible": true,
-        "forecast_id": "a0bedf179aedd07309f49431",
+        "forecast_id": "909eb8b55bcaed9dabf5951a",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:33.028403+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:43.878164+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "H",
         "selected_double_chance": "12",
         "probabilities": {
-          "home": 0.5052309784859342,
-          "draw": 0.2406330813999031,
-          "away": 0.25413594011416274,
-          "home_or_draw": 0.7458640598858374,
-          "home_or_away": 0.759366918600097,
-          "draw_or_away": 0.4947690215140659
+          "home": 0.5052311069907238,
+          "draw": 0.2406323472350903,
+          "away": 0.2541365457741859,
+          "home_or_draw": 0.7458634542258141,
+          "home_or_away": 0.7593676527649097,
+          "draw_or_away": 0.4947688930092762
+        }
+      },
+      {
+        "fixture_id": "football-data.org:567358",
+        "country": "Portugal",
+        "competition_code": "P1",
+        "home_team": "Porto",
+        "away_team": "Sp Lisbon",
+        "kickoff_utc": "2026-11-29T20:30:00+00:00",
+        "provider_status": "TIMED",
+        "timing_eligible": true,
+        "forecast_id": "a1fa8ef02bf88067a6815214",
+        "status": "awaiting_result",
+        "reason": null,
+        "generated_at_utc": "2026-11-28T11:44:43.901970+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
+        "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
+        "predicted_result": "H",
+        "selected_double_chance": "12",
+        "probabilities": {
+          "home": 0.46511916346171445,
+          "draw": 0.2498631757817159,
+          "away": 0.2850176607565696,
+          "home_or_draw": 0.7149823392434304,
+          "home_or_away": 0.750136824218284,
+          "draw_or_away": 0.5348808365382856
         }
       },
       {
@@ -16361,21 +16155,21 @@
         "kickoff_utc": "2026-11-29T21:30:00+00:00",
         "provider_status": "TIMED",
         "timing_eligible": true,
-        "forecast_id": "c832ff03175e8af4be2f6b21",
+        "forecast_id": "4b6d8e520a9297120e9a6222",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:33.048223+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:43.925925+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "H",
         "selected_double_chance": "1X",
         "probabilities": {
-          "home": 0.4725823927930803,
-          "draw": 0.2754331260421512,
-          "away": 0.2519844811647685,
-          "home_or_draw": 0.7480155188352315,
-          "home_or_away": 0.7245668739578488,
-          "draw_or_away": 0.5274176072069197
+          "home": 0.47258031694477265,
+          "draw": 0.2754347460676116,
+          "away": 0.2519849369876158,
+          "home_or_draw": 0.7480150630123843,
+          "home_or_away": 0.7245652539323885,
+          "draw_or_away": 0.5274196830552274
         }
       },
       {
@@ -16387,21 +16181,21 @@
         "kickoff_utc": "2026-11-29T21:30:00+00:00",
         "provider_status": "TIMED",
         "timing_eligible": true,
-        "forecast_id": "91231da0be288da04e0e1dcf",
+        "forecast_id": "4f347fe0de1cc51a7bc22268",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:33.068376+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:43.954059+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "H",
         "selected_double_chance": "12",
         "probabilities": {
-          "home": 0.43422192273619986,
-          "draw": 0.2714257148556417,
-          "away": 0.29435236240815843,
-          "home_or_draw": 0.7056476375918416,
-          "home_or_away": 0.7285742851443583,
-          "draw_or_away": 0.5657780772638001
+          "home": 0.43422006252754863,
+          "draw": 0.27142717744514,
+          "away": 0.2943527600273114,
+          "home_or_draw": 0.7056472399726886,
+          "home_or_away": 0.72857282255486,
+          "draw_or_away": 0.5657799374724515
         }
       },
       {
@@ -16413,21 +16207,21 @@
         "kickoff_utc": "2026-11-29T21:30:00+00:00",
         "provider_status": "TIMED",
         "timing_eligible": true,
-        "forecast_id": "77c5adca691cc1f57f879495",
+        "forecast_id": "f112d624b45d5202d8522bd5",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:33.088469+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:43.978957+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "H",
         "selected_double_chance": "12",
         "probabilities": {
-          "home": 0.45102994607665403,
-          "draw": 0.26374795373829485,
-          "away": 0.28522210018505106,
-          "home_or_draw": 0.7147778998149489,
-          "home_or_away": 0.736252046261705,
-          "draw_or_away": 0.548970053923346
+          "home": 0.451028022977971,
+          "draw": 0.2637494053497537,
+          "away": 0.2852225716722753,
+          "home_or_draw": 0.7147774283277247,
+          "home_or_away": 0.7362505946502463,
+          "draw_or_away": 0.548971977022029
         }
       },
       {
@@ -16439,21 +16233,21 @@
         "kickoff_utc": "2026-11-29T22:30:00+00:00",
         "provider_status": "TIMED",
         "timing_eligible": true,
-        "forecast_id": "0e79e36a9bb4c67cf60dfa10",
+        "forecast_id": "a5135ce51097a7ffe59a9ee2",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:33.108384+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:44.002678+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "H",
         "selected_double_chance": "1X",
         "probabilities": {
-          "home": 0.5157028278456912,
-          "draw": 0.25123114243472056,
-          "away": 0.2330660297195882,
-          "home_or_draw": 0.7669339702804118,
-          "home_or_away": 0.7487688575652794,
-          "draw_or_away": 0.4842971721543088
+          "home": 0.5157006260043525,
+          "draw": 0.251232716712266,
+          "away": 0.2330666572833816,
+          "home_or_draw": 0.7669333427166185,
+          "home_or_away": 0.7487672832877341,
+          "draw_or_away": 0.4842993739956476
         }
       },
       {
@@ -16465,21 +16259,21 @@
         "kickoff_utc": "2026-11-30T17:30:00+00:00",
         "provider_status": "TIMED",
         "timing_eligible": true,
-        "forecast_id": "a5ed016082acae10f7211fcc",
+        "forecast_id": "127731d2ec1dae8bf26a2d8d",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:33.128518+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:44.026462+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "A",
         "selected_double_chance": "X2",
         "probabilities": {
-          "home": 0.19712700485655943,
-          "draw": 0.2198856186724348,
-          "away": 0.5829873764710058,
-          "home_or_draw": 0.41701262352899426,
-          "home_or_away": 0.7801143813275653,
-          "draw_or_away": 0.8028729951434407
+          "home": 0.19712687418524774,
+          "draw": 0.21988748011874126,
+          "away": 0.582985645696011,
+          "home_or_draw": 0.41701435430398903,
+          "home_or_away": 0.7801125198812587,
+          "draw_or_away": 0.8028731258147522
         }
       },
       {
@@ -16491,21 +16285,21 @@
         "kickoff_utc": "2026-11-30T19:45:00+00:00",
         "provider_status": "TIMED",
         "timing_eligible": true,
-        "forecast_id": "c0c0796a3f1040f2c1a00c28",
+        "forecast_id": "38e0dbdf31186ab49002a946",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:33.148425+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:44.050245+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "A",
         "selected_double_chance": "X2",
         "probabilities": {
-          "home": 0.19490503886367724,
-          "draw": 0.2185989683666246,
-          "away": 0.5864959927696982,
-          "home_or_draw": 0.41350400723030184,
-          "home_or_away": 0.7814010316333755,
-          "draw_or_away": 0.8050949611363228
+          "home": 0.19490492486897135,
+          "draw": 0.21860082820493867,
+          "away": 0.58649424692609,
+          "home_or_draw": 0.41350575307391,
+          "home_or_away": 0.7813991717950614,
+          "draw_or_away": 0.8050950751310286
         }
       },
       {
@@ -16517,21 +16311,73 @@
         "kickoff_utc": "2026-11-30T20:00:00+00:00",
         "provider_status": "TIMED",
         "timing_eligible": true,
-        "forecast_id": "b4940ac04579cfbffcb8f202",
+        "forecast_id": "a8a78a8a67b612934ded24ba",
         "status": "awaiting_result",
         "reason": null,
-        "generated_at_utc": "2026-11-27T20:00:33.168332+00:00",
-        "first_verified_public_at_utc": "2026-11-27T20:01:43.744099+00:00",
+        "generated_at_utc": "2026-11-28T11:44:44.074225+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
         "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
         "predicted_result": "H",
         "selected_double_chance": "1X",
         "probabilities": {
-          "home": 0.4850110269178187,
-          "draw": 0.2772901654922971,
-          "away": 0.2376988075898841,
-          "home_or_draw": 0.7623011924101158,
-          "home_or_away": 0.7227098345077028,
-          "draw_or_away": 0.5149889730821813
+          "home": 0.48501132477427394,
+          "draw": 0.2772892673915306,
+          "away": 0.2376994078341954,
+          "home_or_draw": 0.7623005921658046,
+          "home_or_away": 0.7227107326084694,
+          "draw_or_away": 0.514988675225726
+        }
+      },
+      {
+        "fixture_id": "football-data.org:567359",
+        "country": "Portugal",
+        "competition_code": "P1",
+        "home_team": "Casa Pia",
+        "away_team": "Sp Braga",
+        "kickoff_utc": "2026-11-30T20:15:00+00:00",
+        "provider_status": "TIMED",
+        "timing_eligible": true,
+        "forecast_id": "019339b3ce2046c164de1358",
+        "status": "awaiting_result",
+        "reason": null,
+        "generated_at_utc": "2026-11-28T11:44:44.098036+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
+        "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
+        "predicted_result": "A",
+        "selected_double_chance": "X2",
+        "probabilities": {
+          "home": 0.17599303153497062,
+          "draw": 0.23989019322956598,
+          "away": 0.5841167752354633,
+          "home_or_draw": 0.4158832247645366,
+          "home_or_away": 0.7601098067704339,
+          "draw_or_away": 0.8240069684650293
+        }
+      },
+      {
+        "fixture_id": "football-data.org:567360",
+        "country": "Portugal",
+        "competition_code": "P1",
+        "home_team": "Benfica",
+        "away_team": "Famalicao",
+        "kickoff_utc": "2026-11-30T20:15:00+00:00",
+        "provider_status": "TIMED",
+        "timing_eligible": true,
+        "forecast_id": "d3997d73de92c6b20309f48e",
+        "status": "awaiting_result",
+        "reason": null,
+        "generated_at_utc": "2026-11-28T11:44:44.121951+00:00",
+        "first_verified_public_at_utc": "2026-11-28T11:46:00.920666+00:00",
+        "model_version": "poisson-20261101T094559791860Z-b9e4f90e",
+        "predicted_result": "H",
+        "selected_double_chance": "1X",
+        "probabilities": {
+          "home": 0.7389277825244674,
+          "draw": 0.1620627445574526,
+          "away": 0.09900947291808,
+          "home_or_draw": 0.9009905270819201,
+          "home_or_away": 0.8379372554425475,
+          "draw_or_away": 0.2610722174755326
         }
       },
       {
@@ -16550,6 +16396,6 @@
     ],
     "policy_sha256": "c9efd6ee0648ed7b35e5c7180b0e1796e4558fb9af99a4177bc9a53e244fc896"
   },
-  "publication_id": "cf20edfcc5d0566f5529930b",
-  "prepared_at_utc": "2026-11-28T11:44:54.883370+00:00"
+  "publication_id": "b0888f3515b1b6715381896d",
+  "prepared_at_utc": "2026-11-28T19:00:48.192569+00:00"
 }
